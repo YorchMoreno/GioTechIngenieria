@@ -36,15 +36,40 @@
 <!-- NAVBAR -->
 <nav class="navbar-giotech">
   <div class="container">
-    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+    <div class="d-flex align-items-center justify-content-between">
       <a href="../index.html" class="d-flex align-items-center gap-2 text-decoration-none">
         <img src="../image/logo_2.png" alt="GioTech" data-bs-toggle="modal" data-bs-target="#logoModal" style="height:44px;width:auto;filter:drop-shadow(0 0 8px rgba(0,212,255,0.35));transition:all 0.3s;cursor:pointer" onmouseover="this.style.filter='drop-shadow(0 0 16px rgba(0,212,255,0.7))';this.style.transform='scale(1.07)'" onmouseout="this.style.filter='drop-shadow(0 0 8px rgba(0,212,255,0.35))';this.style.transform='scale(1)'">
         <span class="navbar-brand-text">GioTech Ingenieria</span>
       </a>
-      <div class="d-flex gap-3 align-items-center flex-wrap">
+      <!-- Links desktop -->
+      <div class="d-none d-lg-flex gap-3 align-items-center">
         <a href="../index.html#demos" class="nav-link-custom">Demos</a>
         <a href="../index.html#cotizador" class="nav-link-custom">Cotizar</a>
+        <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" class="nav-link-custom"><i class="bi bi-briefcase-fill me-1"></i>Portafolio</a>
         <a href="#" onclick="openWhatsApp(WA_MESSAGES.general);return false;" class="btn-primary-giotech" style="padding:0.5rem 1.2rem;font-size:0.85rem"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
+      </div>
+      <!-- Hamburger mobile -->
+      <button class="d-lg-none navbar-hamburger" type="button" data-bs-toggle="collapse" data-bs-target="#navMobile" aria-expanded="false">
+        <i class="bi bi-list"></i>
+      </button>
+    </div>
+    <!-- Menu mobile desplegable -->
+    <div class="collapse" id="navMobile">
+      <div class="navbar-mobile-menu">
+        <a href="../index.html#demos" class="navbar-mobile-link" onclick="bootstrap.Collapse.getInstance(document.getElementById('navMobile')).hide()">
+          <i class="bi bi-grid-fill me-2"></i>Ver todos los demos
+        </a>
+        <a href="../index.html#cotizador" class="navbar-mobile-link" onclick="bootstrap.Collapse.getInstance(document.getElementById('navMobile')).hide()">
+          <i class="bi bi-chat-dots-fill me-2"></i>Cotizar
+        </a>
+        <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" class="navbar-mobile-link">
+          <i class="bi bi-briefcase-fill me-2"></i>Portafolio
+        </a>
+        <div class="pt-2 pb-1">
+          <a href="#" onclick="openWhatsApp(WA_MESSAGES.general);return false;" class="btn-whatsapp w-100 justify-content-center">
+            <i class="bi bi-whatsapp me-2"></i>Contactar por WhatsApp
+          </a>
+        </div>
       </div>
     </div>
   </div>
@@ -355,7 +380,7 @@
 </footer>
 
 <a href="#" class="whatsapp-float" onclick="openWhatsApp(WA_MESSAGES.general);return false;" title="Contactar por WhatsApp"><i class="bi bi-whatsapp"></i></a>
-<button class="chatbot-toggle" id="chatbotToggle"><i class="bi bi-chat-heart-fill me-2"></i>Hablar con Georgina</button>
+<button class="chatbot-toggle" id="chatbotToggle"><i class="bi bi-chat-heart-fill"></i></button>
 <div class="chatbot-window" id="chatbotWindow">
   <div class="chatbot-header">
     <div class="chatbot-header-info">

@@ -12,18 +12,48 @@
 
 <nav class="navbar-giotech">
   <div class="container">
-    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+    <div class="d-flex align-items-center justify-content-between">
       <a href="index.html" class="d-flex align-items-center gap-2 text-decoration-none">
         <img src="image/logo_2.png" alt="GioTech Ingenieria" id="navLogo" data-bs-toggle="modal" data-bs-target="#logoModal" style="height:46px;width:auto;filter:drop-shadow(0 0 8px rgba(0,212,255,0.35));transition:all 0.3s;cursor:pointer" onmouseover="this.style.filter='drop-shadow(0 0 16px rgba(0,212,255,0.7))';this.style.transform='scale(1.07)'" onmouseout="this.style.filter='drop-shadow(0 0 8px rgba(0,212,255,0.35))';this.style.transform='scale(1)'">
         <span class="navbar-brand-text">GioTech Ingenieria</span>
       </a>
-      <div class="d-flex gap-3 align-items-center flex-wrap">
+      <!-- Links desktop -->
+      <div class="d-none d-lg-flex gap-3 align-items-center">
         <a href="#demos" class="nav-link-custom">Demos</a>
         <a href="#personalizado" class="nav-link-custom">Personalizacion</a>
         <a href="#nosotros" class="nav-link-custom">Nosotros</a>
         <a href="#cotizador" class="nav-link-custom">Cotizar</a>
         <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" class="nav-link-custom"><i class="bi bi-briefcase-fill me-1"></i>Portafolio</a>
         <a href="#" onclick="openWhatsApp(WA_MESSAGES.general);return false;" class="btn-primary-giotech" style="padding:0.5rem 1.2rem;font-size:0.85rem"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
+      </div>
+      <!-- Hamburger mobile -->
+      <button class="d-lg-none navbar-hamburger" type="button" data-bs-toggle="collapse" data-bs-target="#navMobile" aria-expanded="false">
+        <i class="bi bi-list"></i>
+      </button>
+    </div>
+    <!-- Menu mobile desplegable -->
+    <div class="collapse" id="navMobile">
+      <div class="navbar-mobile-menu">
+        <a href="#demos" class="navbar-mobile-link" onclick="bootstrap.Collapse.getInstance(document.getElementById('navMobile')).hide()">
+          <i class="bi bi-grid-fill me-2"></i>Demos
+        </a>
+        <a href="#personalizado" class="navbar-mobile-link" onclick="bootstrap.Collapse.getInstance(document.getElementById('navMobile')).hide()">
+          <i class="bi bi-palette2 me-2"></i>Personalizacion
+        </a>
+        <a href="#nosotros" class="navbar-mobile-link" onclick="bootstrap.Collapse.getInstance(document.getElementById('navMobile')).hide()">
+          <i class="bi bi-info-circle-fill me-2"></i>Nosotros
+        </a>
+        <a href="#cotizador" class="navbar-mobile-link" onclick="bootstrap.Collapse.getInstance(document.getElementById('navMobile')).hide()">
+          <i class="bi bi-chat-dots-fill me-2"></i>Cotizar
+        </a>
+        <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" class="navbar-mobile-link">
+          <i class="bi bi-briefcase-fill me-2"></i>Portafolio
+        </a>
+        <div class="pt-2 pb-1">
+          <a href="#" onclick="openWhatsApp(WA_MESSAGES.general);return false;" class="btn-whatsapp w-100 justify-content-center">
+            <i class="bi bi-whatsapp me-2"></i>Contactar por WhatsApp
+          </a>
+        </div>
       </div>
     </div>
   </div>
@@ -45,7 +75,7 @@
           <a href="#cotizador" class="btn-outline-giotech"><i class="bi bi-chat-dots me-2"></i>Solicitar cotizacion</a>
         </div>
       </div>
-      <div class="col-lg-6 hero-visual">
+      <div class="col-lg-6 hero-visual d-none d-lg-block">
         <div class="hero-mockup pulse-glow">
           <div class="mockup-bar">
             <div class="mockup-dot"></div><div class="mockup-dot"></div><div class="mockup-dot"></div>
@@ -61,6 +91,47 @@
             </div>
             <div class="mockup-line medium"></div>
             <div class="mockup-line short"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MISION Y VISION -->
+<section id="nosotros" style="padding:5rem 0;background:var(--bg-secondary)">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="hero-badge"><i class="bi bi-compass-fill me-1"></i>Quienes somos</div>
+      <h2 class="section-title">Nuestra <span class="gradient-text">identidad</span></h2>
+      <p class="section-subtitle">Los valores y propositos que guian cada proyecto que desarrollamos.</p>
+    </div>
+    <div class="row g-4 align-items-stretch">
+      <div class="col-md-6">
+        <div style="background:var(--bg-card);border:1px solid rgba(0,212,255,0.2);border-radius:20px;padding:2.5rem;height:100%;position:relative;overflow:hidden;transition:all 0.3s" onmouseover="this.style.borderColor='var(--accent-blue)';this.style.boxShadow='0 20px 50px rgba(0,212,255,0.12)'" onmouseout="this.style.borderColor='rgba(0,212,255,0.2)';this.style.boxShadow='none'">
+          <div style="position:absolute;top:-20px;right:-20px;width:120px;height:120px;background:radial-gradient(circle,rgba(0,212,255,0.08),transparent);border-radius:50%"></div>
+          <div style="width:64px;height:64px;background:linear-gradient(135deg,rgba(0,212,255,0.2),rgba(0,212,255,0.05));border:1px solid rgba(0,212,255,0.3);border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:1.8rem;color:var(--accent-blue);margin-bottom:1.5rem"><i class="bi bi-rocket-takeoff-fill"></i></div>
+          <div style="display:inline-block;background:rgba(0,212,255,0.1);border:1px solid rgba(0,212,255,0.25);color:var(--accent-blue);padding:0.25rem 0.9rem;border-radius:20px;font-size:0.78rem;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;margin-bottom:1rem">Mision</div>
+          <h3 style="font-size:1.4rem;font-weight:800;margin-bottom:1rem;line-height:1.3">Impulsar tu negocio con <span style="color:var(--accent-blue)">tecnologia real</span></h3>
+          <p style="color:var(--text-secondary);line-height:1.85;font-size:0.95rem">Brindar soluciones tecnologicas integrales mediante el desarrollo de paginas web profesionales y servicios de soporte tecnico, ayudando a empresas y emprendedores a optimizar sus procesos, fortalecer su presencia digital y aprovechar al maximo las herramientas tecnologicas para su crecimiento.</p>
+          <div style="margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid rgba(0,212,255,0.12);display:flex;gap:1.5rem;flex-wrap:wrap">
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-blue)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Desarrollo web profesional</span></div>
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-blue)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Soporte tecnico</span></div>
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-blue)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Crecimiento digital</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div style="background:var(--bg-card);border:1px solid rgba(0,255,149,0.2);border-radius:20px;padding:2.5rem;height:100%;position:relative;overflow:hidden;transition:all 0.3s" onmouseover="this.style.borderColor='var(--accent-green)';this.style.boxShadow='0 20px 50px rgba(0,255,149,0.1)'" onmouseout="this.style.borderColor='rgba(0,255,149,0.2)';this.style.boxShadow='none'">
+          <div style="position:absolute;top:-20px;right:-20px;width:120px;height:120px;background:radial-gradient(circle,rgba(0,255,149,0.07),transparent);border-radius:50%"></div>
+          <div style="width:64px;height:64px;background:linear-gradient(135deg,rgba(0,255,149,0.2),rgba(0,255,149,0.05));border:1px solid rgba(0,255,149,0.3);border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:1.8rem;color:var(--accent-green);margin-bottom:1.5rem"><i class="bi bi-eye-fill"></i></div>
+          <div style="display:inline-block;background:rgba(0,255,149,0.1);border:1px solid rgba(0,255,149,0.25);color:var(--accent-green);padding:0.25rem 0.9rem;border-radius:20px;font-size:0.78rem;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;margin-bottom:1rem">Vision</div>
+          <h3 style="font-size:1.4rem;font-weight:800;margin-bottom:1rem;line-height:1.3">Ser el aliado estrategico en tu <span style="color:var(--accent-green)">transformacion digital</span></h3>
+          <p style="color:var(--text-secondary);line-height:1.85;font-size:0.95rem">Ser una empresa reconocida por ofrecer soluciones tecnologicas confiables, eficientes e innovadoras, destacandose tanto en el desarrollo web como en el soporte tecnico, posicionando a GioTech Ingenieria como un aliado estrategico en la transformacion digital de negocios.</p>
+          <div style="margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid rgba(0,255,149,0.12);display:flex;gap:1.5rem;flex-wrap:wrap">
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Confiables e innovadores</span></div>
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Aliado estrategico</span></div>
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Transformacion digital</span></div>
           </div>
         </div>
       </div>
@@ -184,57 +255,6 @@
   </div>
 </section>
 
-<!-- MISION Y VISION -->
-<section id="nosotros" style="padding:5rem 0">
-  <div class="container">
-    <div class="text-center mb-5">
-      <div class="hero-badge"><i class="bi bi-compass-fill me-1"></i>Quienes somos</div>
-      <h2 class="section-title">Nuestra <span class="gradient-text">identidad</span></h2>
-      <p class="section-subtitle">Los valores y propositos que guian cada proyecto que desarrollamos.</p>
-    </div>
-    <div class="row g-4 align-items-stretch">
-      <!-- MISION -->
-      <div class="col-md-6">
-        <div style="background:var(--bg-card);border:1px solid rgba(0,212,255,0.2);border-radius:20px;padding:2.5rem;height:100%;position:relative;overflow:hidden;transition:all 0.3s" onmouseover="this.style.borderColor='var(--accent-blue)';this.style.boxShadow='0 20px 50px rgba(0,212,255,0.12)'" onmouseout="this.style.borderColor='rgba(0,212,255,0.2)';this.style.boxShadow='none'">
-          <div style="position:absolute;top:-20px;right:-20px;width:120px;height:120px;background:radial-gradient(circle,rgba(0,212,255,0.08),transparent);border-radius:50%"></div>
-          <div style="width:64px;height:64px;background:linear-gradient(135deg,rgba(0,212,255,0.2),rgba(0,212,255,0.05));border:1px solid rgba(0,212,255,0.3);border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:1.8rem;color:var(--accent-blue);margin-bottom:1.5rem">
-            <i class="bi bi-rocket-takeoff-fill"></i>
-          </div>
-          <div style="display:inline-block;background:rgba(0,212,255,0.1);border:1px solid rgba(0,212,255,0.25);color:var(--accent-blue);padding:0.25rem 0.9rem;border-radius:20px;font-size:0.78rem;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;margin-bottom:1rem">Mision</div>
-          <h3 style="font-size:1.4rem;font-weight:800;margin-bottom:1rem;line-height:1.3">Impulsar tu negocio con <span style="color:var(--accent-blue)">tecnologia real</span></h3>
-          <p style="color:var(--text-secondary);line-height:1.85;font-size:0.95rem">
-            Brindar soluciones tecnologicas integrales mediante el desarrollo de paginas web profesionales y servicios de soporte tecnico, ayudando a empresas y emprendedores a optimizar sus procesos, fortalecer su presencia digital y aprovechar al maximo las herramientas tecnologicas para su crecimiento.
-          </p>
-          <div style="margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid rgba(0,212,255,0.12);display:flex;gap:1.5rem;flex-wrap:wrap">
-            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-blue)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Desarrollo web profesional</span></div>
-            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-blue)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Soporte tecnico</span></div>
-            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-blue)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Crecimiento digital</span></div>
-          </div>
-        </div>
-      </div>
-      <!-- VISION -->
-      <div class="col-md-6">
-        <div style="background:var(--bg-card);border:1px solid rgba(0,255,149,0.2);border-radius:20px;padding:2.5rem;height:100%;position:relative;overflow:hidden;transition:all 0.3s" onmouseover="this.style.borderColor='var(--accent-green)';this.style.boxShadow='0 20px 50px rgba(0,255,149,0.1)'" onmouseout="this.style.borderColor='rgba(0,255,149,0.2)';this.style.boxShadow='none'">
-          <div style="position:absolute;top:-20px;right:-20px;width:120px;height:120px;background:radial-gradient(circle,rgba(0,255,149,0.07),transparent);border-radius:50%"></div>
-          <div style="width:64px;height:64px;background:linear-gradient(135deg,rgba(0,255,149,0.2),rgba(0,255,149,0.05));border:1px solid rgba(0,255,149,0.3);border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:1.8rem;color:var(--accent-green);margin-bottom:1.5rem">
-            <i class="bi bi-eye-fill"></i>
-          </div>
-          <div style="display:inline-block;background:rgba(0,255,149,0.1);border:1px solid rgba(0,255,149,0.25);color:var(--accent-green);padding:0.25rem 0.9rem;border-radius:20px;font-size:0.78rem;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;margin-bottom:1rem">Vision</div>
-          <h3 style="font-size:1.4rem;font-weight:800;margin-bottom:1rem;line-height:1.3">Ser el aliado estrategico en tu <span style="color:var(--accent-green)">transformacion digital</span></h3>
-          <p style="color:var(--text-secondary);line-height:1.85;font-size:0.95rem">
-            Ser una empresa reconocida por ofrecer soluciones tecnologicas confiables, eficientes e innovadoras, destacandose tanto en el desarrollo web como en el soporte tecnico, posicionando a GioTech Ingenieria como un aliado estrategico en la transformacion digital de negocios.
-          </p>
-          <div style="margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid rgba(0,255,149,0.12);display:flex;gap:1.5rem;flex-wrap:wrap">
-            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Confiables e innovadores</span></div>
-            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Aliado estrategico</span></div>
-            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Transformacion digital</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="cotizador-section" id="cotizador">
   <div class="container">
     <div class="text-center mb-5">
@@ -329,7 +349,7 @@
   <i class="bi bi-whatsapp"></i>
 </a>
 
-<button class="chatbot-toggle" id="chatbotToggle"><i class="bi bi-chat-heart-fill me-2"></i>Hablar con Georgina</button>
+<button class="chatbot-toggle" id="chatbotToggle"><i class="bi bi-chat-heart-fill"></i></button>
 <div class="chatbot-window" id="chatbotWindow">
   <div class="chatbot-header">
     <div class="chatbot-header-info">
