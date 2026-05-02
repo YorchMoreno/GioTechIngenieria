@@ -48,6 +48,10 @@ body {
   z-index: 1000;
 }
 
+.navbar-giotech .container > div {
+  gap: 2.5rem;
+}
+
 .navbar-brand-text {
   font-size: 1.4rem;
   font-weight: 700;
@@ -55,6 +59,7 @@ body {
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+  white-space: nowrap;
 }
 
 .nav-link-custom {
@@ -453,11 +458,12 @@ body {
   height: 200%;
   background: radial-gradient(circle, rgba(0,212,255,0.05) 0%, transparent 60%);
   animation: rotate 20s linear infinite;
+  pointer-events: none;
 }
 
 /* ---- FOOTER ---- */
 .footer-giotech {
-  background: var(--bg-secondary);
+  background: #050a14;
   border-top: 1px solid var(--border-color);
   padding: 2.5rem 0;
   text-align: center;
@@ -833,3 +839,32 @@ body {
 .bg-card { background: var(--bg-card); }
 .border-accent { border-color: var(--border-color) !important; }
 .section-pad { padding: 5rem 0; }
+
+/* ---- ACCORDION FAQ ---- */
+.accordion-button::after {
+  filter: invert(1) sepia(1) saturate(5) hue-rotate(175deg);
+}
+.accordion-button:not(.collapsed) {
+  color: var(--accent-blue) !important;
+  background: rgba(0,212,255,0.05) !important;
+  box-shadow: none !important;
+}
+.accordion-button:focus {
+  box-shadow: none !important;
+  border-color: transparent !important;
+}
+.accordion-item + .accordion-item {
+  border-top: none;
+}
+
+/* ---- SCROLL PROGRESS ---- */
+#scrollProgress {
+  pointer-events: none;
+}
+
+/* ---- BACK TO TOP ---- */
+#backToTop {
+  display: none;
+  align-items: center;
+  justify-content: center;
+}

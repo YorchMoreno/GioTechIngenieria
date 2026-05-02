@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
@@ -13,18 +13,19 @@
 <nav class="navbar-giotech">
   <div class="container">
     <div class="d-flex align-items-center justify-content-between">
-      <a href="index.html" class="d-flex align-items-center gap-2 text-decoration-none">
-        <img src="image/logo_2.png" alt="GioTech Ingenieria" id="navLogo" data-bs-toggle="modal" data-bs-target="#logoModal" style="height:46px;width:auto;filter:drop-shadow(0 0 8px rgba(0,212,255,0.35));transition:all 0.3s;cursor:pointer" onmouseover="this.style.filter='drop-shadow(0 0 16px rgba(0,212,255,0.7))';this.style.transform='scale(1.07)'" onmouseout="this.style.filter='drop-shadow(0 0 8px rgba(0,212,255,0.35))';this.style.transform='scale(1)'">
-        <span class="navbar-brand-text">GioTech Ingenieria</span>
+      <a href="index.html" class="d-flex align-items-center gap-2 text-decoration-none flex-shrink-0">
+        <img src="image/logo_2.png" alt="GioTech Ingenieria" id="navLogo" data-bs-toggle="modal" data-bs-target="#logoModal" style="height:52px;width:auto;border-radius:50%;filter:drop-shadow(0 0 8px rgba(0,212,255,0.35));transition:all 0.3s;cursor:pointer" onmouseover="this.style.filter='drop-shadow(0 0 16px rgba(0,212,255,0.7))';this.style.transform='scale(1.07)'" onmouseout="this.style.filter='drop-shadow(0 0 8px rgba(0,212,255,0.35))';this.style.transform='scale(1)'">
+        <span class="navbar-brand-text" style="white-space:nowrap">GioTech Ingenieria</span>
       </a>
       <!-- Links desktop -->
-      <div class="d-none d-lg-flex gap-3 align-items-center">
-        <a href="#demos" class="nav-link-custom">Demos</a>
-        <a href="#personalizado" class="nav-link-custom">Personalizacion</a>
-        <a href="#nosotros" class="nav-link-custom">Nosotros</a>
-        <a href="#cotizador" class="nav-link-custom">Cotizar</a>
-        <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" class="nav-link-custom"><i class="bi bi-briefcase-fill me-1"></i>Portafolio</a>
-        <a href="#" onclick="openWhatsApp(WA_MESSAGES.general);return false;" class="btn-primary-giotech" style="padding:0.5rem 1.2rem;font-size:0.85rem"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
+      <div class="d-none d-lg-flex gap-3 align-items-center" style="flex-shrink:0">
+        <a href="#nosotros" class="nav-link-custom" style="white-space:nowrap">Nosotros</a>
+        <a href="#demos" class="nav-link-custom" style="white-space:nowrap">Demos</a>
+        <a href="#personalizado" class="nav-link-custom" style="white-space:nowrap">Personalizacion</a>
+        <a href="#cotizador" class="nav-link-custom" style="white-space:nowrap">Cotizar</a>
+        <a href="#pagos" class="nav-link-custom" style="white-space:nowrap">Pagos</a>
+        <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" class="nav-link-custom" style="white-space:nowrap"><i class="bi bi-briefcase-fill me-1"></i>Portafolio</a>
+        <a href="https://wa.me/573502837223?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20GioTech%20Ingenieria%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" class="btn-primary-giotech" style="padding:0.5rem 1.2rem;font-size:0.85rem;white-space:nowrap"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
       </div>
       <!-- Hamburger mobile -->
       <button class="d-lg-none navbar-hamburger" type="button" data-bs-toggle="collapse" data-bs-target="#navMobile" aria-expanded="false">
@@ -34,17 +35,20 @@
     <!-- Menu mobile desplegable -->
     <div class="collapse" id="navMobile">
       <div class="navbar-mobile-menu">
+        <a href="#nosotros" class="navbar-mobile-link" onclick="bootstrap.Collapse.getInstance(document.getElementById('navMobile')).hide()">
+          <i class="bi bi-info-circle-fill me-2"></i>Nosotros
+        </a>
         <a href="#demos" class="navbar-mobile-link" onclick="bootstrap.Collapse.getInstance(document.getElementById('navMobile')).hide()">
           <i class="bi bi-grid-fill me-2"></i>Demos
         </a>
         <a href="#personalizado" class="navbar-mobile-link" onclick="bootstrap.Collapse.getInstance(document.getElementById('navMobile')).hide()">
           <i class="bi bi-palette2 me-2"></i>Personalizacion
         </a>
-        <a href="#nosotros" class="navbar-mobile-link" onclick="bootstrap.Collapse.getInstance(document.getElementById('navMobile')).hide()">
-          <i class="bi bi-info-circle-fill me-2"></i>Nosotros
-        </a>
         <a href="#cotizador" class="navbar-mobile-link" onclick="bootstrap.Collapse.getInstance(document.getElementById('navMobile')).hide()">
           <i class="bi bi-chat-dots-fill me-2"></i>Cotizar
+        </a>
+        <a href="#pagos" class="navbar-mobile-link" onclick="bootstrap.Collapse.getInstance(document.getElementById('navMobile')).hide()">
+          <i class="bi bi-credit-card-fill me-2"></i>Pagos
         </a>
         <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" class="navbar-mobile-link">
           <i class="bi bi-briefcase-fill me-2"></i>Portafolio
@@ -141,13 +145,14 @@
 
 <section class="demos-section" id="demos">
   <div class="container">
+
     <div class="text-center mb-5">
       <h2 class="section-title">Explora nuestros <span class="gradient-text">demos</span></h2>
       <p class="section-subtitle">Haz clic en cualquier demo para verlo en accion. Cada uno muestra como se veria tu negocio online.</p>
     </div>
     <div class="row g-4">
       <div class="col-md-6 col-lg-4">
-        <a href="demos/informativa.html" class="demo-card">
+        <a href="demos/informativa.html" class="demo-card" data-bs-toggle="tooltip" data-bs-placement="top" title="Ideal para empresas, consultoras y profesionales independientes">
           <div class="demo-icon" style="background:rgba(108,63,197,0.2);color:#a855f7"><i class="bi bi-building-fill"></i></div>
           <div class="demo-card-title">Pagina Informativa</div>
           <div class="demo-card-desc">Empresa, consultora o profesional. Servicios, equipo, testimonios y contacto. Presencia digital completa.</div>
@@ -155,7 +160,7 @@
         </a>
       </div>
       <div class="col-md-6 col-lg-4">
-        <a href="demos/landing.html" class="demo-card">
+        <a href="demos/landing.html" class="demo-card" data-bs-toggle="tooltip" data-bs-placement="top" title="Perfecta para lanzar productos o captar leads rapidamente">
           <div class="demo-icon" style="background:rgba(0,102,255,0.2);color:#3b82f6"><i class="bi bi-megaphone-fill"></i></div>
           <div class="demo-card-title">Landing Page</div>
           <div class="demo-card-desc">Pagina de aterrizaje para captar clientes. Planes, preguntas frecuentes, testimonios y llamada a la accion.</div>
@@ -163,7 +168,7 @@
         </a>
       </div>
       <div class="col-md-6 col-lg-4">
-        <a href="demos/tienda.html" class="demo-card">
+        <a href="demos/tienda.html" class="demo-card" data-bs-toggle="tooltip" data-bs-placement="top" title="Vende tus productos 24/7 con pedidos por WhatsApp">
           <div class="demo-icon" style="background:rgba(233,30,140,0.2);color:#ec4899"><i class="bi bi-bag-heart-fill"></i></div>
           <div class="demo-card-title">Tienda Online</div>
           <div class="demo-card-desc">Vende tus productos 24/7. Catalogo con imagenes, carrito de compras y pedidos por WhatsApp.</div>
@@ -171,7 +176,7 @@
         </a>
       </div>
       <div class="col-md-6 col-lg-4">
-        <a href="demos/sistema.html" class="demo-card">
+        <a href="demos/sistema.html" class="demo-card" data-bs-toggle="tooltip" data-bs-placement="top" title="Panel administrativo completo para gestionar tu negocio">
           <div class="demo-icon" style="background:rgba(0,180,216,0.2);color:#00b4d8"><i class="bi bi-speedometer2"></i></div>
           <div class="demo-card-title">Sistema Web</div>
           <div class="demo-card-desc">Panel de administracion completo. Usuarios, inventario, pedidos, reportes y estadisticas en tiempo real.</div>
@@ -179,7 +184,7 @@
         </a>
       </div>
       <div class="col-md-6 col-lg-4">
-        <a href="demos/restaurante.html" class="demo-card">
+        <a href="demos/restaurante.html" class="demo-card" data-bs-toggle="tooltip" data-bs-placement="top" title="Menu digital, reservas y pedidos a domicilio por WhatsApp">
           <div class="demo-icon" style="background:rgba(212,160,23,0.2);color:#f59e0b"><i class="bi bi-cup-hot-fill"></i></div>
           <div class="demo-card-title">Restaurante</div>
           <div class="demo-card-desc">Menu digital con fotos, reservas online, galeria y pedidos a domicilio. Ideal para cualquier tipo de restaurante.</div>
@@ -187,7 +192,7 @@
         </a>
       </div>
       <div class="col-md-6 col-lg-4">
-        <a href="demos/negocio.html" class="demo-card">
+        <a href="demos/negocio.html" class="demo-card" data-bs-toggle="tooltip" data-bs-placement="top" title="Catalogo, ubicacion, horarios y contacto directo con tus clientes">
           <div class="demo-icon" style="background:rgba(45,106,79,0.3);color:#22c55e"><i class="bi bi-shop-window"></i></div>
           <div class="demo-card-title">Negocio Local</div>
           <div class="demo-card-desc">Ferreteria, tienda, taller o consultorio. Catalogo, ubicacion, horarios y contacto directo con tus clientes.</div>
@@ -242,7 +247,7 @@
       <div style="position:absolute;bottom:-30px;left:-30px;width:120px;height:120px;background:radial-gradient(circle,rgba(0,255,149,0.08),transparent);border-radius:50%"></div>
       <div class="hero-badge" style="margin-bottom:1.5rem"><i class="bi bi-lightbulb-fill me-1"></i>Sin ideas? Sin problema</div>
       <h3 style="font-size:1.8rem;font-weight:800;margin-bottom:1rem">Te creamos una <span class="gradient-text">pagina de prueba</span></h3>
-      <p style="color:var(--text-secondary);font-size:1.05rem;max-width:550px;margin:0 auto 2rem">Si no tienes claro como quieres tu sitio, te disenamos una pagina de prueba personalizada para que la veas, la apruebes y luego la publicamos. Sin riesgos.</p>
+      <p style="color:var(--text-secondary);font-size:1.05rem;max-width:550px;margin:0 auto 2rem">Si no tienes claro como quieres tu sitio, te disenamos una <strong style="color:var(--accent-blue)">pagina de prueba por solo $20.000 COP</strong>. La creamos bajo marca de agua de GioTech para que la veas, la apruebes y luego la publicamos con tu marca. Sin riesgos.</p>
       <div class="d-flex gap-3 justify-content-center flex-wrap">
         <button class="btn-primary-giotech" onclick="openWhatsApp('Hola, me interesa una pagina de prueba para ver como quedaria mi sitio web. Podrian hacerme una?')">
           <i class="bi bi-whatsapp me-2"></i>Solicitar pagina de prueba
@@ -323,9 +328,179 @@
       <p style="color:var(--text-secondary);font-size:1.05rem;max-width:600px;margin:0 auto 2rem">
         Estos son solo algunos ejemplos. Podemos desarrollar <strong style="color:var(--accent-blue)">cualquier tipo de pagina web</strong> segun las necesidades de tu negocio.
       </p>
-      <button class="btn-whatsapp" onclick="openWhatsApp(WA_MESSAGES.personalizado)">
+      <a href="https://wa.me/573502837223?text=Hola%2C%20quiero%20desarrollar%20un%20proyecto%20web%20personalizado%20con%20GioTech%20Ingenieria." target="_blank" class="btn-whatsapp" style="position:relative;z-index:1">
         <i class="bi bi-whatsapp me-2"></i>Solicitar proyecto personalizado
-      </button>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SECCION DE PAGOS -->
+<section id="pagos" style="padding:5rem 0;background:var(--bg-secondary)">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="hero-badge"><i class="bi bi-credit-card-fill me-1"></i>Metodos de pago</div>
+      <h2 class="section-title">Formas de <span class="gradient-text">pago</span></h2>
+      <p class="section-subtitle">Aceptamos pagos por Nequi, Daviplata y Uala. Rapido, seguro y desde tu celular.</p>
+    </div>
+
+    <!-- Metodos de pago -->
+    <div class="row g-4 justify-content-center mb-5">
+      <div class="col-md-4 col-lg-3">
+        <div class="stat-card text-center" style="height:100%">
+          <div style="width:70px;height:70px;background:linear-gradient(135deg,rgba(134,0,255,0.2),rgba(134,0,255,0.05));border-radius:18px;display:flex;align-items:center;justify-content:center;margin:0 auto 1.5rem;font-size:2rem;color:#8600ff"><i class="bi bi-phone-fill"></i></div>
+          <h3 style="font-size:1.2rem;font-weight:700;margin-bottom:0.75rem">Nequi</h3>
+          <p style="color:var(--text-secondary);font-size:0.9rem;line-height:1.6">Transferencia instantanea desde la app de Nequi.</p>
+          <div style="margin-top:1.2rem;padding-top:1.2rem;border-top:1px solid rgba(0,212,255,0.12)">
+            <div class="d-flex align-items-center justify-content-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Instantaneo</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-lg-3">
+        <div class="stat-card text-center" style="height:100%">
+          <div style="width:70px;height:70px;background:linear-gradient(135deg,rgba(237,28,36,0.2),rgba(237,28,36,0.05));border-radius:18px;display:flex;align-items:center;justify-content:center;margin:0 auto 1.5rem;font-size:2rem;color:#ed1c24"><i class="bi bi-phone-fill"></i></div>
+          <h3 style="font-size:1.2rem;font-weight:700;margin-bottom:0.75rem">Daviplata</h3>
+          <p style="color:var(--text-secondary);font-size:0.9rem;line-height:1.6">Paga facil y rapido con tu billetera Daviplata.</p>
+          <div style="margin-top:1.2rem;padding-top:1.2rem;border-top:1px solid rgba(0,212,255,0.12)">
+            <div class="d-flex align-items-center justify-content-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Instantaneo</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-lg-3">
+        <div class="stat-card text-center" style="height:100%">
+          <div style="width:70px;height:70px;background:linear-gradient(135deg,rgba(0,180,216,0.2),rgba(0,180,216,0.05));border-radius:18px;display:flex;align-items:center;justify-content:center;margin:0 auto 1.5rem;font-size:2rem;color:#00b4d8"><i class="bi bi-wallet2"></i></div>
+          <h3 style="font-size:1.2rem;font-weight:700;margin-bottom:0.75rem">Uala</h3>
+          <p style="color:var(--text-secondary);font-size:0.9rem;line-height:1.6">Transferencia rapida desde tu cuenta Uala.</p>
+          <div style="margin-top:1.2rem;padding-top:1.2rem;border-top:1px solid rgba(0,212,255,0.12)">
+            <div class="d-flex align-items-center justify-content-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Instantaneo</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Condiciones de pago -->
+    <div style="background:linear-gradient(135deg,rgba(0,212,255,0.07),rgba(0,255,149,0.04));border:1px solid rgba(0,212,255,0.2);border-radius:20px;padding:2.5rem;max-width:700px;margin:0 auto 2.5rem">
+      <div class="text-center mb-4">
+        <div class="hero-badge"><i class="bi bi-file-earmark-text-fill me-1"></i>Condiciones de pago</div>
+      </div>
+      <div class="row g-4">
+        <div class="col-sm-6">
+          <div style="background:rgba(0,212,255,0.06);border:1px solid rgba(0,212,255,0.15);border-radius:14px;padding:1.5rem;text-align:center;height:100%">
+            <div style="font-size:2.2rem;font-weight:800;background:var(--gradient-main);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1">50%</div>
+            <div style="font-weight:700;margin:0.5rem 0 0.4rem;font-size:0.95rem">Al firmar el contrato</div>
+            <div style="color:var(--text-secondary);font-size:0.85rem;line-height:1.5">Pago inicial al momento de firmar el contrato de prestacion de servicios.</div>
+          </div>
+        </div>
+        <div class="col-sm-6">
+          <div style="background:rgba(0,255,149,0.06);border:1px solid rgba(0,255,149,0.15);border-radius:14px;padding:1.5rem;text-align:center;height:100%">
+            <div style="font-size:2.2rem;font-weight:800;background:var(--gradient-main);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1">50%</div>
+            <div style="font-weight:700;margin:0.5rem 0 0.4rem;font-size:0.95rem">Al entregar el proyecto</div>
+            <div style="color:var(--text-secondary);font-size:0.85rem;line-height:1.5">Pago final una vez el proyecto este terminado y aprobado por ti.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center">
+      <p style="color:var(--text-secondary);font-size:0.95rem;margin-bottom:1.5rem">Tienes dudas sobre los pagos? Contactanos y te explicamos todo.</p>
+      <a href="https://wa.me/573502837223?text=Hola%2C%20tengo%20dudas%20sobre%20los%20metodos%20de%20pago.%20Podrian%20ayudarme%3F" target="_blank" class="btn-primary-giotech">
+        <i class="bi bi-whatsapp me-2"></i>Consultar sobre pagos
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SECCION FAQ -->
+<section style="padding:5rem 0;background:var(--bg-primary)">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="hero-badge"><i class="bi bi-question-circle-fill me-1"></i>Preguntas frecuentes</div>
+      <h2 class="section-title">Todo lo que necesitas <span class="gradient-text">saber</span></h2>
+      <p class="section-subtitle">Resolvemos tus dudas antes de empezar.</p>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="accordion" id="faqAccordion">
+
+          <div class="accordion-item" style="background:var(--bg-card);border:1px solid rgba(0,212,255,0.15);border-radius:14px;margin-bottom:0.75rem;overflow:hidden">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" style="background:var(--bg-card);color:var(--text-primary);font-family:Poppins,sans-serif;font-weight:600;font-size:0.95rem;box-shadow:none;border-radius:14px">
+                <i class="bi bi-clock-fill me-2" style="color:var(--accent-blue)"></i>
+                Cuanto tiempo tarda en estar lista mi pagina?
+              </button>
+            </h2>
+            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body" style="color:var(--text-secondary);font-size:0.9rem;line-height:1.7;background:var(--bg-card)">
+                Depende del tipo de proyecto. Una <strong style="color:var(--accent-blue)">pagina informativa o landing</strong> puede estar lista en 3-5 dias. Una <strong style="color:var(--accent-blue)">tienda online o sistema web</strong> puede tomar entre 1 y 3 semanas. Siempre te damos un plazo estimado antes de empezar.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" style="background:var(--bg-card);border:1px solid rgba(0,212,255,0.15);border-radius:14px;margin-bottom:0.75rem;overflow:hidden">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" style="background:var(--bg-card);color:var(--text-primary);font-family:Poppins,sans-serif;font-weight:600;font-size:0.95rem;box-shadow:none;border-radius:14px">
+                <i class="bi bi-pencil-fill me-2" style="color:var(--accent-green)"></i>
+                Puedo pedir cambios despues de que este lista?
+              </button>
+            </h2>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body" style="color:var(--text-secondary);font-size:0.9rem;line-height:1.7;background:var(--bg-card)">
+                Si. Durante el desarrollo tienes <strong style="color:var(--accent-green)">rondas de revision incluidas</strong> para ajustar colores, textos, imagenes y estructura. Cambios mayores despues de la entrega se cotizan por separado.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" style="background:var(--bg-card);border:1px solid rgba(0,212,255,0.15);border-radius:14px;margin-bottom:0.75rem;overflow:hidden">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" style="background:var(--bg-card);color:var(--text-primary);font-family:Poppins,sans-serif;font-weight:600;font-size:0.95rem;box-shadow:none;border-radius:14px">
+                <i class="bi bi-globe me-2" style="color:var(--accent-blue)"></i>
+                El dominio y el hosting estan incluidos?
+              </button>
+            </h2>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body" style="color:var(--text-secondary);font-size:0.9rem;line-height:1.7;background:var(--bg-card)">
+                El precio del desarrollo no incluye dominio ni hosting, pero te <strong style="color:var(--accent-blue)">asesoramos en la compra</strong> y nos encargamos de la configuracion completa. Los costos de dominio y hosting son muy accesibles y te los explicamos con detalle.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" style="background:var(--bg-card);border:1px solid rgba(0,212,255,0.15);border-radius:14px;margin-bottom:0.75rem;overflow:hidden">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" style="background:var(--bg-card);color:var(--text-primary);font-family:Poppins,sans-serif;font-weight:600;font-size:0.95rem;box-shadow:none;border-radius:14px">
+                <i class="bi bi-phone-fill me-2" style="color:var(--accent-green)"></i>
+                La pagina se ve bien en celular?
+              </button>
+            </h2>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body" style="color:var(--text-secondary);font-size:0.9rem;line-height:1.7;background:var(--bg-card)">
+                <strong style="color:var(--accent-green)">100% si.</strong> Todos nuestros sitios son responsive por defecto. Se adaptan perfectamente a celular, tablet y computador. Mas del 70% de los usuarios navegan desde el celular, por eso es una prioridad para nosotros.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" style="background:var(--bg-card);border:1px solid rgba(0,212,255,0.15);border-radius:14px;overflow:hidden">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" style="background:var(--bg-card);color:var(--text-primary);font-family:Poppins,sans-serif;font-weight:600;font-size:0.95rem;box-shadow:none;border-radius:14px">
+                <i class="bi bi-shield-check-fill me-2" style="color:var(--accent-blue)"></i>
+                Que pasa si no quedo satisfecho con el resultado?
+              </button>
+            </h2>
+            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body" style="color:var(--text-secondary);font-size:0.9rem;line-height:1.7;background:var(--bg-card)">
+                Trabajamos con un proceso de aprobacion por etapas. No pasamos a la siguiente fase sin tu visto bueno. Ademas, el <strong style="color:var(--accent-blue)">50% final se paga al entregar</strong>, lo que garantiza que el resultado te satisfaga antes de completar el pago.
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="text-center mt-4">
+          <p style="color:var(--text-secondary);font-size:0.9rem;margin-bottom:1rem">Tienes otra pregunta?</p>
+          <a href="https://wa.me/573502837223?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20sus%20servicios." target="_blank" class="btn-outline-giotech" style="font-size:0.9rem;padding:0.6rem 1.5rem">
+            <i class="bi bi-whatsapp me-2"></i>Preguntanos por WhatsApp
+          </a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -333,14 +508,15 @@
 <footer class="footer-giotech">
   <div class="container">
     <div class="mb-3">
-      <img src="image/logo_1.png" alt="GioTech Ingenieria" style="height:60px;width:auto;filter:drop-shadow(0 0 12px rgba(0,212,255,0.35));cursor:pointer;transition:all 0.3s" data-bs-toggle="modal" data-bs-target="#logoModal" onmouseover="this.style.filter='drop-shadow(0 0 20px rgba(0,212,255,0.7))'" onmouseout="this.style.filter='drop-shadow(0 0 12px rgba(0,212,255,0.35))'">
+      <img src="image/logo_1.png" alt="GioTech Ingenieria" style="height:68px;width:auto;border-radius:50%;filter:drop-shadow(0 0 12px rgba(0,212,255,0.35));cursor:pointer;transition:all 0.3s" data-bs-toggle="modal" data-bs-target="#logoModal" onmouseover="this.style.filter='drop-shadow(0 0 20px rgba(0,212,255,0.7))'" onmouseout="this.style.filter='drop-shadow(0 0 12px rgba(0,212,255,0.35))'">
     </div>
     <div class="footer-brand">GioTech Ingenieria</div>
     <p class="footer-text">Desarrollado por George Moreno | GioTech Ingenieria &copy; <span class="footer-year"></span></p>
     <p class="footer-text mt-1">Desarrollo web profesional a tu medida</p>
     <div class="mt-3 d-flex gap-3 justify-content-center flex-wrap">
       <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" style="color:var(--accent-blue);text-decoration:none;font-size:0.9rem"><i class="bi bi-briefcase-fill me-1"></i>Ver Portafolio</a>
-      <a href="#" onclick="openWhatsApp(WA_MESSAGES.general);return false;" style="color:var(--accent-green);text-decoration:none;font-size:0.9rem"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
+      <a href="https://github.com/YorchMorenola" target="_blank" style="color:#6e8efb;text-decoration:none;font-size:0.9rem"><i class="bi bi-github me-1"></i>GitHub</a>
+      <a href="https://wa.me/573502837223?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20GioTech%20Ingenieria%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" style="color:var(--accent-green);text-decoration:none;font-size:0.9rem"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
     </div>
   </div>
 </footer>
@@ -401,14 +577,21 @@ function actualizarResumen() {
   var rs = document.getElementById("resumenSection");
   var rp = document.getElementById("resumenPlaceholder");
   if (tipoVal || extras.length > 0 || desc) {
-    rs.style.display = "block"; rp.style.display = "none";
+    rs.style.display = "block"; 
+    rp.style.display = "none";
     document.getElementById("tipoResult").textContent = tipoText || "Tipo no seleccionado";
     var extrasEl = document.getElementById("extrasResult");
     if (extras.length > 0) {
       extrasEl.innerHTML = "<strong>Funcionalidades:</strong><br>" + extras.join(", ");
-    } else { extrasEl.innerHTML = ""; }
-  } else { rs.style.display = "none"; rp.style.display = "block"; }
+    } else { 
+      extrasEl.innerHTML = ""; 
+    }
+  } else { 
+    rs.style.display = "none"; 
+    rp.style.display = "block"; 
+  }
 }
+
 function enviarSolicitud() {
   var tipo = document.getElementById("tipoPagina");
   var tipoText = tipo.value ? tipo.options[tipo.selectedIndex].text : "No especificado";
@@ -420,6 +603,7 @@ function enviarSolicitud() {
   if (desc) msg += "\n\nDescripcion: " + desc;
   msg += "\n\nQuedo atento a su cotizacion.";
   openWhatsApp(msg);
+  if (typeof mostrarToast === 'function') mostrarToast('Solicitud enviada por WhatsApp!', 'success');
 }
 </script>
 </body>
