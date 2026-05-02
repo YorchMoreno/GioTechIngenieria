@@ -24,8 +24,8 @@
     if (statusEl) statusEl.textContent = 'Asesora virtual';
     if (avatarEl) avatarEl.innerHTML   = '<i class="bi bi-person-hearts"></i>';
 
-    // Actualizar boton toggle
-    toggle.innerHTML = '<i class="bi bi-chat-heart-fill me-2"></i>Hablar con Georgina';
+    // Actualizar boton toggle — solo icono
+    toggle.innerHTML = '<i class="bi bi-chat-heart-fill"></i>';
 
     toggle.addEventListener('click', function() {
       isOpen = !isOpen;
