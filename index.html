@@ -1,0 +1,406 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GioTech Ingenieria - Paginas Web Profesionales</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav class="navbar-giotech">
+  <div class="container">
+    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+      <a href="index.html" class="d-flex align-items-center gap-2 text-decoration-none">
+        <img src="image/logo_2.png" alt="GioTech Ingenieria" id="navLogo" data-bs-toggle="modal" data-bs-target="#logoModal" style="height:46px;width:auto;filter:drop-shadow(0 0 8px rgba(0,212,255,0.35));transition:all 0.3s;cursor:pointer" onmouseover="this.style.filter='drop-shadow(0 0 16px rgba(0,212,255,0.7))';this.style.transform='scale(1.07)'" onmouseout="this.style.filter='drop-shadow(0 0 8px rgba(0,212,255,0.35))';this.style.transform='scale(1)'">
+        <span class="navbar-brand-text">GioTech Ingenieria</span>
+      </a>
+      <div class="d-flex gap-3 align-items-center flex-wrap">
+        <a href="#demos" class="nav-link-custom">Demos</a>
+        <a href="#personalizado" class="nav-link-custom">Personalizacion</a>
+        <a href="#nosotros" class="nav-link-custom">Nosotros</a>
+        <a href="#cotizador" class="nav-link-custom">Cotizar</a>
+        <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" class="nav-link-custom"><i class="bi bi-briefcase-fill me-1"></i>Portafolio</a>
+        <a href="#" onclick="openWhatsApp(WA_MESSAGES.general);return false;" class="btn-primary-giotech" style="padding:0.5rem 1.2rem;font-size:0.85rem"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="hero-section">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="container position-relative">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <div class="hero-badge"><i class="bi bi-lightning-charge-fill me-1"></i>Desarrollo Web Profesional</div>
+        <h1 class="hero-title">Lleva tu negocio al <span class="gradient-text">mundo digital</span></h1>
+        <p class="hero-subtitle">Explora demos reales de paginas web profesionales y descubre como podemos transformar tu negocio. Cada sitio es <strong style="color:var(--accent-blue)">100% personalizado</strong> para ti.</p>
+        <div class="hero-price"><i class="bi bi-palette-fill me-2"></i>Tu marca, tus colores, tu estilo</div>
+        <p class="hero-price-note">Cuentanos tu idea y te cotizamos sin compromiso</p>
+        <div class="hero-buttons">
+          <a href="#demos" class="btn-primary-giotech"><i class="bi bi-grid-fill me-2"></i>Ver demos</a>
+          <a href="#cotizador" class="btn-outline-giotech"><i class="bi bi-chat-dots me-2"></i>Solicitar cotizacion</a>
+        </div>
+      </div>
+      <div class="col-lg-6 hero-visual">
+        <div class="hero-mockup pulse-glow">
+          <div class="mockup-bar">
+            <div class="mockup-dot"></div><div class="mockup-dot"></div><div class="mockup-dot"></div>
+          </div>
+          <div class="mockup-content">
+            <div class="mockup-line accent"></div>
+            <div class="mockup-line medium"></div>
+            <div class="mockup-line short"></div>
+            <div class="mockup-cards">
+              <div class="mockup-card-mini"></div>
+              <div class="mockup-card-mini"></div>
+              <div class="mockup-card-mini"></div>
+            </div>
+            <div class="mockup-line medium"></div>
+            <div class="mockup-line short"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="demos-section" id="demos">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Explora nuestros <span class="gradient-text">demos</span></h2>
+      <p class="section-subtitle">Haz clic en cualquier demo para verlo en accion. Cada uno muestra como se veria tu negocio online.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <a href="demos/informativa.html" class="demo-card">
+          <div class="demo-icon" style="background:rgba(108,63,197,0.2);color:#a855f7"><i class="bi bi-building-fill"></i></div>
+          <div class="demo-card-title">Pagina Informativa</div>
+          <div class="demo-card-desc">Empresa, consultora o profesional. Servicios, equipo, testimonios y contacto. Presencia digital completa.</div>
+          <div class="demo-card-arrow"><i class="bi bi-arrow-up-right"></i></div>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <a href="demos/landing.html" class="demo-card">
+          <div class="demo-icon" style="background:rgba(0,102,255,0.2);color:#3b82f6"><i class="bi bi-megaphone-fill"></i></div>
+          <div class="demo-card-title">Landing Page</div>
+          <div class="demo-card-desc">Pagina de aterrizaje para captar clientes. Planes, preguntas frecuentes, testimonios y llamada a la accion.</div>
+          <div class="demo-card-arrow"><i class="bi bi-arrow-up-right"></i></div>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <a href="demos/tienda.html" class="demo-card">
+          <div class="demo-icon" style="background:rgba(233,30,140,0.2);color:#ec4899"><i class="bi bi-bag-heart-fill"></i></div>
+          <div class="demo-card-title">Tienda Online</div>
+          <div class="demo-card-desc">Vende tus productos 24/7. Catalogo con imagenes, carrito de compras y pedidos por WhatsApp.</div>
+          <div class="demo-card-arrow"><i class="bi bi-arrow-up-right"></i></div>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <a href="demos/sistema.html" class="demo-card">
+          <div class="demo-icon" style="background:rgba(0,180,216,0.2);color:#00b4d8"><i class="bi bi-speedometer2"></i></div>
+          <div class="demo-card-title">Sistema Web</div>
+          <div class="demo-card-desc">Panel de administracion completo. Usuarios, inventario, pedidos, reportes y estadisticas en tiempo real.</div>
+          <div class="demo-card-arrow"><i class="bi bi-arrow-up-right"></i></div>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <a href="demos/restaurante.html" class="demo-card">
+          <div class="demo-icon" style="background:rgba(212,160,23,0.2);color:#f59e0b"><i class="bi bi-cup-hot-fill"></i></div>
+          <div class="demo-card-title">Restaurante</div>
+          <div class="demo-card-desc">Menu digital con fotos, reservas online, galeria y pedidos a domicilio. Ideal para cualquier tipo de restaurante.</div>
+          <div class="demo-card-arrow"><i class="bi bi-arrow-up-right"></i></div>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <a href="demos/negocio.html" class="demo-card">
+          <div class="demo-icon" style="background:rgba(45,106,79,0.3);color:#22c55e"><i class="bi bi-shop-window"></i></div>
+          <div class="demo-card-title">Negocio Local</div>
+          <div class="demo-card-desc">Ferreteria, tienda, taller o consultorio. Catalogo, ubicacion, horarios y contacto directo con tus clientes.</div>
+          <div class="demo-card-arrow"><i class="bi bi-arrow-up-right"></i></div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PERSONALIZACION 100% -->
+<section id="personalizado" style="padding:5rem 0;background:var(--bg-secondary)">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="hero-badge" style="margin-bottom:1rem"><i class="bi bi-stars me-1"></i>Lo que nos diferencia</div>
+      <h2 class="section-title">Sitios web <span class="gradient-text">100% personalizados</span></h2>
+      <p class="section-subtitle">Los demos son solo ejemplos. Tu sitio sera completamente unico, disenado especialmente para tu marca.</p>
+    </div>
+    <div class="row g-4 mb-5">
+      <div class="col-md-6 col-lg-3">
+        <div class="stat-card text-center">
+          <div style="width:60px;height:60px;background:linear-gradient(135deg,rgba(0,212,255,0.2),rgba(0,255,149,0.1));border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-size:1.6rem;color:var(--accent-blue)"><i class="bi bi-palette2"></i></div>
+          <div style="font-weight:700;margin-bottom:0.5rem">Colores a tu medida</div>
+          <div style="color:var(--text-secondary);font-size:0.9rem">Usamos exactamente los colores de tu marca o te ayudamos a elegirlos</div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="stat-card text-center">
+          <div style="width:60px;height:60px;background:linear-gradient(135deg,rgba(0,212,255,0.2),rgba(0,255,149,0.1));border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-size:1.6rem;color:var(--accent-green)"><i class="bi bi-type"></i></div>
+          <div style="font-weight:700;margin-bottom:0.5rem">Tipografia unica</div>
+          <div style="color:var(--text-secondary);font-size:0.9rem">Elegimos la fuente perfecta que refleje la personalidad de tu negocio</div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="stat-card text-center">
+          <div style="width:60px;height:60px;background:linear-gradient(135deg,rgba(0,212,255,0.2),rgba(0,255,149,0.1));border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-size:1.6rem;color:var(--accent-blue)"><i class="bi bi-layout-wtf"></i></div>
+          <div style="font-weight:700;margin-bottom:0.5rem">Diseno exclusivo</div>
+          <div style="color:var(--text-secondary);font-size:0.9rem">Cada seccion, cada elemento disenado pensando en tu negocio y tus clientes</div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="stat-card text-center">
+          <div style="width:60px;height:60px;background:linear-gradient(135deg,rgba(0,212,255,0.2),rgba(0,255,149,0.1));border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-size:1.6rem;color:var(--accent-green)"><i class="bi bi-phone-fill"></i></div>
+          <div style="font-weight:700;margin-bottom:0.5rem">100% Responsive</div>
+          <div style="color:var(--text-secondary);font-size:0.9rem">Se ve perfecto en celular, tablet y computador. Siempre.</div>
+        </div>
+      </div>
+    </div>
+    <!-- PAGINA DE PRUEBA -->
+    <div style="background:linear-gradient(135deg,rgba(0,212,255,0.08),rgba(0,255,149,0.05));border:1px solid rgba(0,212,255,0.25);border-radius:24px;padding:3rem;text-align:center;position:relative;overflow:hidden">
+      <div style="position:absolute;top:-30px;right:-30px;width:150px;height:150px;background:radial-gradient(circle,rgba(0,212,255,0.1),transparent);border-radius:50%"></div>
+      <div style="position:absolute;bottom:-30px;left:-30px;width:120px;height:120px;background:radial-gradient(circle,rgba(0,255,149,0.08),transparent);border-radius:50%"></div>
+      <div class="hero-badge" style="margin-bottom:1.5rem"><i class="bi bi-lightbulb-fill me-1"></i>Sin ideas? Sin problema</div>
+      <h3 style="font-size:1.8rem;font-weight:800;margin-bottom:1rem">Te creamos una <span class="gradient-text">pagina de prueba</span></h3>
+      <p style="color:var(--text-secondary);font-size:1.05rem;max-width:550px;margin:0 auto 2rem">Si no tienes claro como quieres tu sitio, te disenamos una pagina de prueba personalizada para que la veas, la apruebes y luego la publicamos. Sin riesgos.</p>
+      <div class="d-flex gap-3 justify-content-center flex-wrap">
+        <button class="btn-primary-giotech" onclick="openWhatsApp('Hola, me interesa una pagina de prueba para ver como quedaria mi sitio web. Podrian hacerme una?')">
+          <i class="bi bi-whatsapp me-2"></i>Solicitar pagina de prueba
+        </button>
+        <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" class="btn-outline-giotech">
+          <i class="bi bi-briefcase-fill me-2"></i>Ver portafolio
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MISION Y VISION -->
+<section id="nosotros" style="padding:5rem 0">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="hero-badge"><i class="bi bi-compass-fill me-1"></i>Quienes somos</div>
+      <h2 class="section-title">Nuestra <span class="gradient-text">identidad</span></h2>
+      <p class="section-subtitle">Los valores y propositos que guian cada proyecto que desarrollamos.</p>
+    </div>
+    <div class="row g-4 align-items-stretch">
+      <!-- MISION -->
+      <div class="col-md-6">
+        <div style="background:var(--bg-card);border:1px solid rgba(0,212,255,0.2);border-radius:20px;padding:2.5rem;height:100%;position:relative;overflow:hidden;transition:all 0.3s" onmouseover="this.style.borderColor='var(--accent-blue)';this.style.boxShadow='0 20px 50px rgba(0,212,255,0.12)'" onmouseout="this.style.borderColor='rgba(0,212,255,0.2)';this.style.boxShadow='none'">
+          <div style="position:absolute;top:-20px;right:-20px;width:120px;height:120px;background:radial-gradient(circle,rgba(0,212,255,0.08),transparent);border-radius:50%"></div>
+          <div style="width:64px;height:64px;background:linear-gradient(135deg,rgba(0,212,255,0.2),rgba(0,212,255,0.05));border:1px solid rgba(0,212,255,0.3);border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:1.8rem;color:var(--accent-blue);margin-bottom:1.5rem">
+            <i class="bi bi-rocket-takeoff-fill"></i>
+          </div>
+          <div style="display:inline-block;background:rgba(0,212,255,0.1);border:1px solid rgba(0,212,255,0.25);color:var(--accent-blue);padding:0.25rem 0.9rem;border-radius:20px;font-size:0.78rem;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;margin-bottom:1rem">Mision</div>
+          <h3 style="font-size:1.4rem;font-weight:800;margin-bottom:1rem;line-height:1.3">Impulsar tu negocio con <span style="color:var(--accent-blue)">tecnologia real</span></h3>
+          <p style="color:var(--text-secondary);line-height:1.85;font-size:0.95rem">
+            Brindar soluciones tecnologicas integrales mediante el desarrollo de paginas web profesionales y servicios de soporte tecnico, ayudando a empresas y emprendedores a optimizar sus procesos, fortalecer su presencia digital y aprovechar al maximo las herramientas tecnologicas para su crecimiento.
+          </p>
+          <div style="margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid rgba(0,212,255,0.12);display:flex;gap:1.5rem;flex-wrap:wrap">
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-blue)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Desarrollo web profesional</span></div>
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-blue)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Soporte tecnico</span></div>
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-blue)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Crecimiento digital</span></div>
+          </div>
+        </div>
+      </div>
+      <!-- VISION -->
+      <div class="col-md-6">
+        <div style="background:var(--bg-card);border:1px solid rgba(0,255,149,0.2);border-radius:20px;padding:2.5rem;height:100%;position:relative;overflow:hidden;transition:all 0.3s" onmouseover="this.style.borderColor='var(--accent-green)';this.style.boxShadow='0 20px 50px rgba(0,255,149,0.1)'" onmouseout="this.style.borderColor='rgba(0,255,149,0.2)';this.style.boxShadow='none'">
+          <div style="position:absolute;top:-20px;right:-20px;width:120px;height:120px;background:radial-gradient(circle,rgba(0,255,149,0.07),transparent);border-radius:50%"></div>
+          <div style="width:64px;height:64px;background:linear-gradient(135deg,rgba(0,255,149,0.2),rgba(0,255,149,0.05));border:1px solid rgba(0,255,149,0.3);border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:1.8rem;color:var(--accent-green);margin-bottom:1.5rem">
+            <i class="bi bi-eye-fill"></i>
+          </div>
+          <div style="display:inline-block;background:rgba(0,255,149,0.1);border:1px solid rgba(0,255,149,0.25);color:var(--accent-green);padding:0.25rem 0.9rem;border-radius:20px;font-size:0.78rem;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;margin-bottom:1rem">Vision</div>
+          <h3 style="font-size:1.4rem;font-weight:800;margin-bottom:1rem;line-height:1.3">Ser el aliado estrategico en tu <span style="color:var(--accent-green)">transformacion digital</span></h3>
+          <p style="color:var(--text-secondary);line-height:1.85;font-size:0.95rem">
+            Ser una empresa reconocida por ofrecer soluciones tecnologicas confiables, eficientes e innovadoras, destacandose tanto en el desarrollo web como en el soporte tecnico, posicionando a GioTech Ingenieria como un aliado estrategico en la transformacion digital de negocios.
+          </p>
+          <div style="margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid rgba(0,255,149,0.12);display:flex;gap:1.5rem;flex-wrap:wrap">
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Confiables e innovadores</span></div>
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Aliado estrategico</span></div>
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Transformacion digital</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cotizador-section" id="cotizador">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="section-title">Solicita tu <span class="gradient-text">cotizacion</span></h2>
+      <p class="section-subtitle">Cuentanos que tipo de pagina necesitas. Te contactamos con una propuesta personalizada sin compromiso.</p>
+    </div>
+    <div class="row g-4 align-items-start">
+      <div class="col-lg-8">
+        <div class="cotizador-card">
+          <div class="mb-4">
+            <p class="form-label-custom">Tipo de pagina que necesitas</p>
+            <select class="form-select-custom" id="tipoPagina" onchange="actualizarResumen()">
+              <option value="">-- Selecciona un tipo --</option>
+              <option value="informativa">Pagina Informativa</option>
+              <option value="landing">Landing Page</option>
+              <option value="tienda">Tienda Online</option>
+              <option value="sistema">Sistema Web Personalizado</option>
+              <option value="restaurante">Pagina para Restaurante</option>
+              <option value="negocio">Negocio Local</option>
+              <option value="otro">Otro (lo describo abajo)</option>
+            </select>
+          </div>
+          <div class="mb-4">
+            <p class="form-label-custom">Funcionalidades que te interesan</p>
+            <div class="checkbox-group">
+              <label class="checkbox-item"><input type="checkbox" class="extra-check" value="SEO Optimizado" onchange="actualizarResumen()"><span>SEO Optimizado</span></label>
+              <label class="checkbox-item"><input type="checkbox" class="extra-check" value="Blog o Noticias" onchange="actualizarResumen()"><span>Blog o Noticias</span></label>
+              <label class="checkbox-item"><input type="checkbox" class="extra-check" value="Galeria de fotos" onchange="actualizarResumen()"><span>Galeria de fotos</span></label>
+              <label class="checkbox-item"><input type="checkbox" class="extra-check" value="Formulario de contacto" onchange="actualizarResumen()"><span>Formulario de contacto</span></label>
+              <label class="checkbox-item"><input type="checkbox" class="extra-check" value="Chat en vivo" onchange="actualizarResumen()"><span>Chat en vivo</span></label>
+              <label class="checkbox-item"><input type="checkbox" class="extra-check" value="Sistema de reservas" onchange="actualizarResumen()"><span>Sistema de reservas</span></label>
+              <label class="checkbox-item"><input type="checkbox" class="extra-check" value="Pagos en linea" onchange="actualizarResumen()"><span>Pagos en linea</span></label>
+              <label class="checkbox-item"><input type="checkbox" class="extra-check" value="Multi-idioma" onchange="actualizarResumen()"><span>Multi-idioma</span></label>
+            </div>
+          </div>
+          <div class="mb-4">
+            <p class="form-label-custom">Describe tu proyecto (opcional)</p>
+            <textarea id="descripcion" class="form-select-custom" rows="3" placeholder="Ej: Tengo una tienda de ropa y quiero vender online, con catalogo, carrito y pago..." style="resize:vertical;height:auto" onkeyup="actualizarResumen()"></textarea>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="price-display" id="resumenSection" style="display:none">
+          <div class="price-label">Tu solicitud</div>
+          <div style="font-size:1rem;font-weight:700;color:var(--accent-blue);margin:0.5rem 0" id="tipoResult">-</div>
+          <div id="extrasResult" style="color:var(--text-secondary);font-size:0.82rem;margin-bottom:1rem;text-align:left"></div>
+          <div style="color:var(--text-secondary);font-size:0.8rem;margin-bottom:1.2rem">Te contactaremos con una propuesta a medida</div>
+          <button class="btn-whatsapp w-100 justify-content-center" onclick="enviarSolicitud()">
+            <i class="bi bi-whatsapp me-2"></i>Enviar solicitud
+          </button>
+        </div>
+        <div class="price-display" id="resumenPlaceholder">
+          <i class="bi bi-chat-square-text-fill" style="font-size:2rem;color:var(--accent-blue);display:block;margin-bottom:0.75rem"></i>
+          <div class="price-label">Selecciona opciones</div>
+          <div style="color:var(--text-secondary);font-size:0.9rem">y te enviamos una cotizacion personalizada</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="custom-project-section">
+  <div class="container">
+    <div class="custom-project-card">
+      <h2 class="section-title mb-3">No encuentras lo que buscas?</h2>
+      <p style="color:var(--text-secondary);font-size:1.05rem;max-width:600px;margin:0 auto 2rem">
+        Estos son solo algunos ejemplos. Podemos desarrollar <strong style="color:var(--accent-blue)">cualquier tipo de pagina web</strong> segun las necesidades de tu negocio.
+      </p>
+      <button class="btn-whatsapp" onclick="openWhatsApp(WA_MESSAGES.personalizado)">
+        <i class="bi bi-whatsapp me-2"></i>Solicitar proyecto personalizado
+      </button>
+    </div>
+  </div>
+</section>
+
+<footer class="footer-giotech">
+  <div class="container">
+    <div class="mb-3">
+      <img src="image/logo_1.png" alt="GioTech Ingenieria" style="height:60px;width:auto;filter:drop-shadow(0 0 12px rgba(0,212,255,0.35));cursor:pointer;transition:all 0.3s" data-bs-toggle="modal" data-bs-target="#logoModal" onmouseover="this.style.filter='drop-shadow(0 0 20px rgba(0,212,255,0.7))'" onmouseout="this.style.filter='drop-shadow(0 0 12px rgba(0,212,255,0.35))'">
+    </div>
+    <div class="footer-brand">GioTech Ingenieria</div>
+    <p class="footer-text">Desarrollado por George Moreno | GioTech Ingenieria &copy; <span class="footer-year"></span></p>
+    <p class="footer-text mt-1">Desarrollo web profesional a tu medida</p>
+    <div class="mt-3 d-flex gap-3 justify-content-center flex-wrap">
+      <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" style="color:var(--accent-blue);text-decoration:none;font-size:0.9rem"><i class="bi bi-briefcase-fill me-1"></i>Ver Portafolio</a>
+      <a href="#" onclick="openWhatsApp(WA_MESSAGES.general);return false;" style="color:var(--accent-green);text-decoration:none;font-size:0.9rem"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="whatsapp-float" onclick="openWhatsApp(WA_MESSAGES.general);return false;" title="Contactar por WhatsApp">
+  <i class="bi bi-whatsapp"></i>
+</a>
+
+<button class="chatbot-toggle" id="chatbotToggle"><i class="bi bi-chat-heart-fill me-2"></i>Hablar con Georgina</button>
+<div class="chatbot-window" id="chatbotWindow">
+  <div class="chatbot-header">
+    <div class="chatbot-header-info">
+      <div class="chatbot-avatar"><i class="bi bi-person-hearts"></i></div>
+      <div>
+        <div class="chatbot-name">Georgina</div>
+        <div class="chatbot-status">Asesora virtual</div>
+      </div>
+    </div>
+    <button class="chatbot-close" id="chatbotClose"><i class="bi bi-x-lg"></i></button>
+  </div>
+  <div class="chatbot-messages" id="chatMessages"></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/whatsapp.js"></script>
+<script src="js/app.js"></script>
+<script src="js/chatbot.js"></script>
+
+<!-- MODAL LOGO -->
+<div class="modal fade" id="logoModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered" style="max-width:520px">
+    <div class="modal-content" style="background:var(--bg-card);border:1px solid rgba(0,212,255,0.25);border-radius:24px;overflow:hidden">
+      <div class="modal-header" style="border-bottom:1px solid rgba(0,212,255,0.15);padding:1.25rem 1.75rem">
+        <div>
+          <h5 class="modal-title" style="font-weight:800;font-size:1.1rem">GioTech Ingenieria</h5>
+          <div style="color:var(--text-secondary);font-size:0.82rem">Desarrollo web profesional</div>
+        </div>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body" style="padding:2.5rem;text-align:center;background:radial-gradient(ellipse at center,rgba(0,212,255,0.06) 0%,transparent 70%)">
+        <img src="image/logo_1.png" alt="GioTech Ingenieria" style="max-width:100%;max-height:320px;width:auto;filter:drop-shadow(0 0 24px rgba(0,212,255,0.4))">
+      </div>
+      <div class="modal-footer" style="border-top:1px solid rgba(0,212,255,0.15);padding:1.25rem 1.75rem;justify-content:center;gap:0.75rem">
+        <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" class="btn-outline-giotech" style="font-size:0.85rem;padding:0.5rem 1.2rem"><i class="bi bi-briefcase-fill me-1"></i>Ver portafolio</a>
+        <button class="btn-primary-giotech" style="font-size:0.85rem;padding:0.5rem 1.2rem" onclick="openWhatsApp(WA_MESSAGES.general)" data-bs-dismiss="modal"><i class="bi bi-whatsapp me-1"></i>Contactar</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script>
+function actualizarResumen() {
+  var tipo = document.getElementById("tipoPagina");
+  var tipoVal = tipo.value;
+  var tipoText = tipoVal ? tipo.options[tipo.selectedIndex].text : "";
+  var extras = [];
+  document.querySelectorAll(".extra-check:checked").forEach(function(cb){ extras.push(cb.value); });
+  var desc = document.getElementById("descripcion").value.trim();
+  var rs = document.getElementById("resumenSection");
+  var rp = document.getElementById("resumenPlaceholder");
+  if (tipoVal || extras.length > 0 || desc) {
+    rs.style.display = "block"; rp.style.display = "none";
+    document.getElementById("tipoResult").textContent = tipoText || "Tipo no seleccionado";
+    var extrasEl = document.getElementById("extrasResult");
+    if (extras.length > 0) {
+      extrasEl.innerHTML = "<strong>Funcionalidades:</strong><br>" + extras.join(", ");
+    } else { extrasEl.innerHTML = ""; }
+  } else { rs.style.display = "none"; rp.style.display = "block"; }
+}
+function enviarSolicitud() {
+  var tipo = document.getElementById("tipoPagina");
+  var tipoText = tipo.value ? tipo.options[tipo.selectedIndex].text : "No especificado";
+  var extras = [];
+  document.querySelectorAll(".extra-check:checked").forEach(function(cb){ extras.push(cb.value); });
+  var desc = document.getElementById("descripcion").value.trim();
+  var msg = "Hola, me interesa una pagina web con GioTech Ingenieria.\n\nTipo: " + tipoText;
+  if (extras.length > 0) msg += "\nFuncionalidades: " + extras.join(", ");
+  if (desc) msg += "\n\nDescripcion: " + desc;
+  msg += "\n\nQuedo atento a su cotizacion.";
+  openWhatsApp(msg);
+}
+</script>
+</body>
+</html>
