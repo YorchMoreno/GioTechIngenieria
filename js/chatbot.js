@@ -10,22 +10,51 @@
     return isDemo ? page : 'demos/' + page;
   }
 
+  // ── DATOS DE DEMOS WEB ─────────────────────────────────────────
+  var demos = {
+    informativa: {
+      msg1: 'Una <strong>pagina informativa</strong> es perfecta para ti. Podemos incluir: quienes somos, servicios, equipo, testimonios y formulario de contacto.',
+      msg2: 'Mira como quedaria para una consultora real. Recuerda que todo es <strong>100% personalizado</strong> para tu marca.',
+      demoFile: 'informativa.html',
+      waKey: 'informativa'
+    },
+    tienda: {
+      msg1: 'Una <strong>tienda online</strong> te permite vender tus productos 24/7 desde cualquier lugar.',
+      msg2: 'Incluye catalogo con fotos, carrito de compras, y los pedidos llegan directo a tu <strong>WhatsApp</strong>. Facil para ti y para tus clientes.',
+      demoFile: 'tienda.html',
+      waKey: 'tienda'
+    },
+    restaurante: {
+      msg1: 'Para un <strong>restaurante o cafe</strong> tenemos algo genial: menu digital con fotos, reservas online y pedidos a domicilio por WhatsApp.',
+      msg2: 'Tus clientes ven el menu desde el celular y hacen su pedido en segundos. Mira como se ve.',
+      demoFile: 'restaurante.html',
+      waKey: 'restaurante'
+    },
+    negocio: {
+      msg1: 'Para un <strong>negocio local</strong> (ferreteria, taller, consultorio, tienda) creamos una pagina con catalogo, horarios, ubicacion y contacto directo.',
+      msg2: 'Tus clientes te encontraran en Google y podran contactarte con un solo clic.',
+      demoFile: 'negocio.html',
+      waKey: 'negocio'
+    },
+    landing: {
+      msg1: 'Una <strong>landing page</strong> es ideal para lanzar un producto o captar clientes con una pagina de alto impacto.',
+      msg2: 'Incluye testimonios, preguntas frecuentes y llamadas a la accion que convierten visitantes en clientes reales.',
+      demoFile: 'landing.html',
+      waKey: 'landing'
+    },
+    sistema: {
+      msg1: 'Un <strong>sistema web</strong> es una solucion a medida: panel de admin, usuarios, inventario, pedidos, reportes y mas.',
+      msg2: 'Automatiza procesos y ten todo bajo control desde cualquier dispositivo. Mira como luce un panel real.',
+      demoFile: 'sistema.html',
+      waKey: 'sistema'
+    }
+  };
+
   function init() {
     var toggle = document.getElementById('chatbotToggle');
     var win    = document.getElementById('chatbotWindow');
     var closeBtn = document.getElementById('chatbotClose');
     if (!toggle || !win) return;
-
-    // Actualizar textos del header al nombre Georgina
-    var nameEl   = win.querySelector('.chatbot-name');
-    var statusEl = win.querySelector('.chatbot-status');
-    var avatarEl = win.querySelector('.chatbot-avatar');
-    if (nameEl)   nameEl.textContent  = 'Georgina';
-    if (statusEl) statusEl.textContent = 'Asesora virtual';
-    if (avatarEl) avatarEl.innerHTML   = '<i class="bi bi-person-hearts"></i>';
-
-    // Actualizar boton toggle — solo icono
-    toggle.innerHTML = '<i class="bi bi-chat-heart-fill"></i>';
 
     toggle.addEventListener('click', function() {
       isOpen = !isOpen;
@@ -107,177 +136,203 @@
     msgs.scrollTop = msgs.scrollHeight;
   }
 
-  // ── BIENVENIDA ──────────────────────────────────────────────
+  // ── BIENVENIDA (mejorada - 3 servicios) ─────────────────────
   function showWelcome() {
     typing(function() {
-      addMsg('Hola! Soy <strong>Georgina</strong>, tu asesora virtual de <strong>GioTech Ingenieria</strong>.');
+      addMsg('Hola! Soy <strong>Georgina</strong>, tu asesora virtual en <strong>GioTech Ingenieria</strong>. Estoy aqui para ayudarte.');
       typing(function() {
-        addMsg('Estoy aqui para ayudarte a encontrar la pagina web perfecta para tu negocio. Para empezar... <strong>que tipo de negocio tienes?</strong>');
+        addMsg('Ofrecemos tres servicios principales. <strong>En que te puedo ayudar hoy?</strong>');
         setTimeout(function() {
           addOptions([
-            { label: '<i class="bi bi-building me-1"></i>Empresa o consultora',      action: respInformativa },
-            { label: '<i class="bi bi-bag-heart-fill me-1"></i>Tienda / productos',   action: respTienda },
-            { label: '<i class="bi bi-cup-hot-fill me-1"></i>Restaurante o cafe',     action: respRestaurante },
-            { label: '<i class="bi bi-shop-window me-1"></i>Negocio local',           action: respNegocio },
-            { label: '<i class="bi bi-megaphone-fill me-1"></i>Lanzar un producto',   action: respLanding },
-            { label: '<i class="bi bi-speedometer2 me-1"></i>Necesito un sistema',    action: respSistema },
-            { label: '<i class="bi bi-question-circle me-1"></i>No estoy seguro',     action: respNoSeguro }
+            { label: '<i class="bi bi-code-slash me-1"></i>Necesito una pagina web',           action: flujoWeb },
+            { label: '<i class="bi bi-camera-video-fill me-1"></i>Quiero camaras de seguridad', action: flujoCamaras },
+            { label: '<i class="bi bi-headset me-1"></i>Necesito soporte tecnico',              action: flujoSoporte },
+            { label: '<i class="bi bi-question-circle me-1"></i>Quiero saber mas sobre GioTech', action: flujoInfo }
           ]);
         }, 400);
       }, 800);
     }, 700);
   }
 
-  // ── RESPUESTAS ───────────────────────────────────────────────
-  function respInformativa() {
+  // ── FLUJO: PAGINAS WEB ──────────────────────────────────────
+  function flujoWeb() {
     typing(function() {
-      addMsg('Una <strong>pagina informativa</strong> es perfecta para ti. Podemos incluir: quienes somos, servicios, equipo, testimonios y formulario de contacto.');
+      addMsg('Genial! Creamos paginas web <strong>100% personalizadas</strong>. Cada sitio se disena exclusivamente para tu marca: tus colores, tu estilo, tu contenido.');
       typing(function() {
-        addMsg('Mira como quedaria para una consultora real. Recuerda que los colores, fuentes y contenido son <strong>100% personalizados</strong> para tu marca.');
+        addMsg('Para recomendarte el demo ideal, cuentame: <strong>que tipo de negocio tienes?</strong>');
+        setTimeout(function() {
+          addOptions([
+            { label: '<i class="bi bi-building me-1"></i>Empresa o consultora',      action: function() { mostrarDemo('informativa'); } },
+            { label: '<i class="bi bi-bag-heart-fill me-1"></i>Tienda / productos',   action: function() { mostrarDemo('tienda'); } },
+            { label: '<i class="bi bi-cup-hot-fill me-1"></i>Restaurante o cafe',     action: function() { mostrarDemo('restaurante'); } },
+            { label: '<i class="bi bi-shop-window me-1"></i>Negocio local',           action: function() { mostrarDemo('negocio'); } },
+            { label: '<i class="bi bi-megaphone-fill me-1"></i>Lanzar un producto',   action: function() { mostrarDemo('landing'); } },
+            { label: '<i class="bi bi-speedometer2 me-1"></i>Necesito un sistema',    action: function() { mostrarDemo('sistema'); } }
+          ]);
+        }, 400);
+      }, 800);
+    }, 700);
+  }
+
+  function mostrarDemo(key) {
+    var data = demos[key];
+    typing(function() {
+      addMsg(data.msg1);
+      typing(function() {
+        addMsg(data.msg2);
         setTimeout(function() {
           addActions([
-            { cls: 'demo',     label: '<i class="bi bi-eye-fill me-1"></i>Ver demo',     action: function() { window.location.href = demoPath('informativa.html'); } },
-            { cls: 'cotizar',  label: '<i class="bi bi-chat-text me-1"></i>Cotizar',     action: function() { window.location.href = base + 'index.html#cotizador'; } },
-            { cls: 'whatsapp', label: '<i class="bi bi-whatsapp me-1"></i>Escribir',     action: function() { openWhatsApp(WA_MESSAGES.informativa); } }
+            { cls: 'demo',     label: '<i class="bi bi-eye-fill me-1"></i>Ver demo',   action: function() { window.location.href = demoPath(data.demoFile); } },
+            { cls: 'cotizar',  label: '<i class="bi bi-chat-text me-1"></i>Cotizar',   action: function() { window.location.href = base + 'index.html#cotizador'; } },
+            { cls: 'whatsapp', label: '<i class="bi bi-whatsapp me-1"></i>Escribir',   action: function() { openWhatsApp(WA_MESSAGES[data.waKey]); } }
           ]);
         }, 400);
-        setTimeout(function() { addMsg('Tambien puedo mostrarte mas opciones si quieres.'); preguntarMas(); }, 2000);
+        setTimeout(function() { ofrecerMasOpciones(); }, 2200);
       }, 800);
     }, 700);
   }
 
-  function respTienda() {
+  // ── FLUJO: CAMARAS DE SEGURIDAD ─────────────────────────────
+  function flujoCamaras() {
     typing(function() {
-      addMsg('Una <strong>tienda online</strong> te permite vender tus productos las 24 horas, los 7 dias de la semana, desde cualquier lugar del mundo.');
+      addMsg('Excelente! La seguridad es fundamental. Instalamos <strong>sistemas de videovigilancia profesional</strong> con monitoreo desde tu celular.');
       typing(function() {
-        addMsg('Incluye catalogo con fotos, carrito de compras, y los pedidos llegan directo a tu <strong>WhatsApp</strong>. Sin complicaciones.');
+        addMsg('Trabajamos con camaras HD y 4K, vision nocturna, deteccion de movimiento y grabacion continua. <strong>Es para un negocio o para tu hogar?</strong>');
+        setTimeout(function() {
+          addOptions([
+            { label: '<i class="bi bi-building-fill me-1"></i>Para mi negocio o empresa', action: function() { camarasDetalle('negocio'); } },
+            { label: '<i class="bi bi-house-door-fill me-1"></i>Para mi hogar',           action: function() { camarasDetalle('hogar'); } },
+            { label: '<i class="bi bi-chat-dots me-1"></i>Quiero que me asesoren',        action: function() { openWhatsApp(WA_MESSAGES.camaras); } }
+          ]);
+        }, 400);
+      }, 900);
+    }, 700);
+  }
+
+  function camarasDetalle(tipo) {
+    typing(function() {
+      if (tipo === 'negocio') {
+        addMsg('Para negocios instalamos sistemas con <strong>multiples camaras</strong>, cobertura de puntos criticos, acceso remoto multi-usuario y grabacion en DVR/NVR.');
+      } else {
+        addMsg('Para hogares configuramos camaras con <strong>vision nocturna, alertas al celular, audio bidireccional</strong> y respaldo en la nube. Toda tu familia protegida.');
+      }
+      typing(function() {
+        addMsg('George puede visitarte para <strong>evaluar tu espacio sin costo</strong> y recomendarte el sistema ideal. Quieres agendar una visita?');
         setTimeout(function() {
           addActions([
-            { cls: 'demo',     label: '<i class="bi bi-eye-fill me-1"></i>Ver demo',     action: function() { window.location.href = demoPath('tienda.html'); } },
-            { cls: 'cotizar',  label: '<i class="bi bi-chat-text me-1"></i>Cotizar',     action: function() { window.location.href = base + 'index.html#cotizador'; } },
-            { cls: 'whatsapp', label: '<i class="bi bi-whatsapp me-1"></i>Escribir',     action: function() { openWhatsApp(WA_MESSAGES.tienda); } }
+            { cls: 'whatsapp', label: '<i class="bi bi-whatsapp me-1"></i>Si, contactar a George', action: function() { openWhatsApp(WA_MESSAGES.camaras); } },
+            { cls: 'cotizar',  label: '<i class="bi bi-arrow-left me-1"></i>Ver otros servicios',  action: volverMenuPrincipal }
           ]);
         }, 400);
-        setTimeout(function() { addMsg('Tambien puedo mostrarte mas opciones si quieres.'); preguntarMas(); }, 2000);
       }, 800);
     }, 700);
   }
 
-  function respRestaurante() {
+  // ── FLUJO: SOPORTE TECNICO ──────────────────────────────────
+  function flujoSoporte() {
     typing(function() {
-      addMsg('Para un <strong>restaurante o cafe</strong> tenemos algo especial: menu digital con fotos, sistema de reservas, galeria y pedidos a domicilio por WhatsApp.');
+      addMsg('Claro! Ofrecemos <strong>soporte tecnico profesional</strong> para que tu negocio nunca se detenga por problemas tecnologicos.');
       typing(function() {
-        addMsg('Tus clientes podran ver el menu desde el celular y hacer su pedido en segundos. Mira el demo.');
+        addMsg('<strong>Que problema tienes?</strong> Asi puedo orientarte mejor.');
+        setTimeout(function() {
+          addOptions([
+            { label: '<i class="bi bi-pc-display me-1"></i>Mi PC va lenta o tiene problemas',    action: function() { soporteDetalle('pc'); } },
+            { label: '<i class="bi bi-wifi-off me-1"></i>Problemas con internet o WiFi',         action: function() { soporteDetalle('red'); } },
+            { label: '<i class="bi bi-download me-1"></i>Necesito instalar software',             action: function() { soporteDetalle('software'); } },
+            { label: '<i class="bi bi-tools me-1"></i>Otro problema tecnico',                     action: function() { soporteDetalle('otro'); } }
+          ]);
+        }, 400);
+      }, 800);
+    }, 700);
+  }
+
+  function soporteDetalle(tipo) {
+    var mensajes = {
+      pc: 'Hacemos <strong>mantenimiento preventivo y correctivo</strong>: limpieza interna, optimizacion de sistema, eliminacion de virus y recuperacion de datos.',
+      red: 'Configuramos <strong>routers, puntos de acceso WiFi, cableado estructurado</strong> y solucionamos problemas de conectividad para que tu red sea estable.',
+      software: 'Instalamos <strong>Windows, Office, antivirus, drivers</strong> y cualquier software que necesites. Todo configurado y listo para trabajar.',
+      otro: 'No hay problema! George puede diagnosticar cualquier falla tecnica. Atendemos <strong>presencial o de forma remota</strong> segun lo que necesites.'
+    };
+    typing(function() {
+      addMsg(mensajes[tipo]);
+      typing(function() {
+        addMsg('Podemos atenderte <strong>presencial o de forma remota</strong>. Escribele a George y te solucionamos rapido.');
         setTimeout(function() {
           addActions([
-            { cls: 'demo',     label: '<i class="bi bi-eye-fill me-1"></i>Ver demo',     action: function() { window.location.href = demoPath('restaurante.html'); } },
-            { cls: 'cotizar',  label: '<i class="bi bi-chat-text me-1"></i>Cotizar',     action: function() { window.location.href = base + 'index.html#cotizador'; } },
-            { cls: 'whatsapp', label: '<i class="bi bi-whatsapp me-1"></i>Escribir',     action: function() { openWhatsApp(WA_MESSAGES.restaurante); } }
+            { cls: 'whatsapp', label: '<i class="bi bi-whatsapp me-1"></i>Contactar a George', action: function() { openWhatsApp(WA_MESSAGES.soporte); } },
+            { cls: 'cotizar',  label: '<i class="bi bi-arrow-left me-1"></i>Ver otros servicios', action: volverMenuPrincipal }
           ]);
         }, 400);
-        setTimeout(function() { addMsg('Tambien puedo mostrarte mas opciones si quieres.'); preguntarMas(); }, 2000);
       }, 800);
     }, 700);
   }
 
-  function respNegocio() {
+  // ── FLUJO: INFO SOBRE GIOTECH ───────────────────────────────
+  function flujoInfo() {
     typing(function() {
-      addMsg('Para un <strong>negocio local</strong> como ferreteria, taller, consultorio o tienda, creamos una pagina con catalogo, horarios, ubicacion y contacto directo.');
+      addMsg('<strong>GioTech Ingenieria</strong> es una empresa de soluciones tecnologicas fundada por George Moreno. Nos especializamos en tres areas:');
       typing(function() {
-        addMsg('Tus clientes te encontraran en Google y podran contactarte con un solo clic. Mira el demo.');
-        setTimeout(function() {
-          addActions([
-            { cls: 'demo',     label: '<i class="bi bi-eye-fill me-1"></i>Ver demo',     action: function() { window.location.href = demoPath('negocio.html'); } },
-            { cls: 'cotizar',  label: '<i class="bi bi-chat-text me-1"></i>Cotizar',     action: function() { window.location.href = base + 'index.html#cotizador'; } },
-            { cls: 'whatsapp', label: '<i class="bi bi-whatsapp me-1"></i>Escribir',     action: function() { openWhatsApp(WA_MESSAGES.negocio); } }
-          ]);
-        }, 400);
-        setTimeout(function() { addMsg('Tambien puedo mostrarte mas opciones si quieres.'); preguntarMas(); }, 2000);
-      }, 800);
+        addMsg('<strong>1.</strong> Desarrollo de paginas web profesionales<br><strong>2.</strong> Instalacion de camaras de seguridad<br><strong>3.</strong> Soporte tecnico (mantenimiento, redes, software)');
+        typing(function() {
+          addMsg('Trabajamos con negocios y personas en Colombia. Todo personalizado y con atencion directa por WhatsApp. <strong>Que servicio te interesa explorar?</strong>');
+          setTimeout(function() {
+            addOptions([
+              { label: '<i class="bi bi-code-slash me-1"></i>Paginas web',       action: flujoWeb },
+              { label: '<i class="bi bi-camera-video-fill me-1"></i>Camaras',    action: flujoCamaras },
+              { label: '<i class="bi bi-headset me-1"></i>Soporte tecnico',      action: flujoSoporte },
+              { label: '<i class="bi bi-whatsapp me-1"></i>Hablar con George',   action: function() { openWhatsApp(WA_MESSAGES.general); } }
+            ]);
+          }, 400);
+        }, 900);
+      }, 900);
     }, 700);
   }
 
-  function respLanding() {
+  // ── VOLVER AL MENU PRINCIPAL ─────────────────────────────────
+  function volverMenuPrincipal() {
     typing(function() {
-      addMsg('Una <strong>landing page</strong> es ideal para lanzar un producto, captar clientes o promocionar un servicio especifico con una sola pagina de alto impacto.');
-      typing(function() {
-        addMsg('Incluye formulario de captura, testimonios, preguntas frecuentes y llamadas a la accion que convierten visitantes en clientes.');
-        setTimeout(function() {
-          addActions([
-            { cls: 'demo',     label: '<i class="bi bi-eye-fill me-1"></i>Ver demo',     action: function() { window.location.href = demoPath('landing.html'); } },
-            { cls: 'cotizar',  label: '<i class="bi bi-chat-text me-1"></i>Cotizar',     action: function() { window.location.href = base + 'index.html#cotizador'; } },
-            { cls: 'whatsapp', label: '<i class="bi bi-whatsapp me-1"></i>Escribir',     action: function() { openWhatsApp(WA_MESSAGES.landing); } }
-          ]);
-        }, 400);
-        setTimeout(function() { addMsg('Tambien puedo mostrarte mas opciones si quieres.'); preguntarMas(); }, 2000);
-      }, 800);
-    }, 700);
+      addMsg('Sin problema! <strong>En que mas te puedo ayudar?</strong>');
+      setTimeout(function() {
+        addOptions([
+          { label: '<i class="bi bi-code-slash me-1"></i>Paginas web',           action: flujoWeb },
+          { label: '<i class="bi bi-camera-video-fill me-1"></i>Camaras',        action: flujoCamaras },
+          { label: '<i class="bi bi-headset me-1"></i>Soporte tecnico',          action: flujoSoporte },
+          { label: '<i class="bi bi-whatsapp me-1"></i>Hablar con George',       action: function() { openWhatsApp(WA_MESSAGES.general); } }
+        ]);
+      }, 400);
+    }, 600);
   }
 
-  function respSistema() {
-    typing(function() {
-      addMsg('Un <strong>sistema web</strong> es una solucion a medida: panel de administracion, gestion de usuarios, inventario, pedidos, reportes y mucho mas.');
-      typing(function() {
-        addMsg('Automatiza los procesos de tu negocio y ten todo bajo control desde cualquier dispositivo. Mira como luce un panel real.');
-        setTimeout(function() {
-          addActions([
-            { cls: 'demo',     label: '<i class="bi bi-eye-fill me-1"></i>Ver demo',     action: function() { window.location.href = demoPath('sistema.html'); } },
-            { cls: 'cotizar',  label: '<i class="bi bi-chat-text me-1"></i>Cotizar',     action: function() { window.location.href = base + 'index.html#cotizador'; } },
-            { cls: 'whatsapp', label: '<i class="bi bi-whatsapp me-1"></i>Escribir',     action: function() { openWhatsApp(WA_MESSAGES.sistema); } }
-          ]);
-        }, 400);
-        setTimeout(function() { addMsg('Tambien puedo mostrarte mas opciones si quieres.'); preguntarMas(); }, 2000);
-      }, 800);
-    }, 700);
-  }
-
-  function respNoSeguro() {
-    typing(function() {
-      addMsg('No te preocupes, es muy normal! Muchos clientes llegan sin una idea clara y juntos encontramos la solucion perfecta.');
-      typing(function() {
-        addMsg('Te propongo dos caminos: explorar todos los demos para que te inspires, o hablar directamente con George para que te asesore sin compromiso.');
-        setTimeout(function() {
-          addActions([
-            { cls: 'demo',     label: '<i class="bi bi-grid-fill me-1"></i>Ver todos los demos', action: function() { window.location.href = base + 'index.html#demos'; } },
-            { cls: 'cotizar',  label: '<i class="bi bi-lightbulb-fill me-1"></i>Pagina de prueba', action: function() { openWhatsApp('Hola, no tengo claro que tipo de pagina necesito. Me podrian hacer una pagina de prueba para ver opciones?'); } },
-            { cls: 'whatsapp', label: '<i class="bi bi-whatsapp me-1"></i>Hablar con George',     action: function() { openWhatsApp(WA_MESSAGES.general); } }
-          ]);
-        }, 400);
-      }, 800);
-    }, 700);
-  }
-
-  // ── PREGUNTAR SI QUIERE VER MAS ──────────────────────────────
-  function preguntarMas() {
-    setTimeout(function() {
-      addOptions([
-        { label: '<i class="bi bi-arrow-left me-1"></i>Ver otras opciones', action: function() {
-          typing(function() {
-            addMsg('Claro! Que otro tipo de negocio te interesa?');
-            setTimeout(function() {
-              addOptions([
-                { label: '<i class="bi bi-building me-1"></i>Empresa o consultora',    action: respInformativa },
-                { label: '<i class="bi bi-bag-heart-fill me-1"></i>Tienda / productos', action: respTienda },
-                { label: '<i class="bi bi-cup-hot-fill me-1"></i>Restaurante o cafe',   action: respRestaurante },
-                { label: '<i class="bi bi-shop-window me-1"></i>Negocio local',         action: respNegocio },
-                { label: '<i class="bi bi-megaphone-fill me-1"></i>Lanzar un producto', action: respLanding },
-                { label: '<i class="bi bi-speedometer2 me-1"></i>Necesito un sistema',  action: respSistema }
-              ]);
-            }, 400);
-          }, 600);
-        }},
-        { label: '<i class="bi bi-whatsapp me-1"></i>Listo, quiero cotizar', action: function() {
-          typing(function() {
-            addMsg('Perfecto! George te atendera personalmente y te enviara una propuesta a medida. Haz clic abajo para escribirle ahora.');
-            setTimeout(function() {
-              addActions([
-                { cls: 'whatsapp', label: '<i class="bi bi-whatsapp me-1"></i>Escribir a George ahora', action: function() { openWhatsApp(WA_MESSAGES.general); } }
-              ]);
-            }, 400);
-          }, 600);
-        }}
-      ]);
-    }, 500);
+  // ── OFRECER MAS OPCIONES (despues de mostrar demo) ───────────
+  function ofrecerMasOpciones() {
+    addOptions([
+      { label: '<i class="bi bi-arrow-left me-1"></i>Ver otros demos', action: function() {
+        typing(function() {
+          addMsg('Claro! Que tipo de negocio te interesa ahora?');
+          setTimeout(function() {
+            addOptions([
+              { label: '<i class="bi bi-building me-1"></i>Empresa',        action: function() { mostrarDemo('informativa'); } },
+              { label: '<i class="bi bi-bag-heart-fill me-1"></i>Tienda',   action: function() { mostrarDemo('tienda'); } },
+              { label: '<i class="bi bi-cup-hot-fill me-1"></i>Restaurante', action: function() { mostrarDemo('restaurante'); } },
+              { label: '<i class="bi bi-shop-window me-1"></i>Negocio local', action: function() { mostrarDemo('negocio'); } },
+              { label: '<i class="bi bi-megaphone-fill me-1"></i>Landing',  action: function() { mostrarDemo('landing'); } },
+              { label: '<i class="bi bi-speedometer2 me-1"></i>Sistema',    action: function() { mostrarDemo('sistema'); } }
+            ]);
+          }, 400);
+        }, 600);
+      }},
+      { label: '<i class="bi bi-grid-3x3-gap me-1"></i>Otros servicios (camaras, soporte)', action: volverMenuPrincipal },
+      { label: '<i class="bi bi-whatsapp me-1"></i>Listo, quiero cotizar', action: function() {
+        typing(function() {
+          addMsg('Perfecto! George te atendera personalmente. Haz clic para escribirle ahora y recibir tu propuesta a medida.');
+          setTimeout(function() {
+            addActions([
+              { cls: 'whatsapp', label: '<i class="bi bi-whatsapp me-1"></i>Escribir a George', action: function() { openWhatsApp(WA_MESSAGES.general); } }
+            ]);
+          }, 400);
+        }, 600);
+      }}
+    ]);
   }
 
   document.addEventListener('DOMContentLoaded', init);

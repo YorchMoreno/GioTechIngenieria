@@ -152,6 +152,7 @@ document.addEventListener('DOMContentLoaded', function() {
   var backTop = document.createElement('button');
   backTop.id = 'backToTop';
   backTop.innerHTML = '<i class="bi bi-arrow-up"></i>';
+  backTop.setAttribute('aria-label', 'Volver al inicio');
   backTop.style.cssText = [
     'position:fixed', 'bottom:170px', 'right:24px', 'z-index:998',
     'width:42px', 'height:42px', 'border-radius:50%', 'border:none',

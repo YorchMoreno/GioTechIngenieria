@@ -3,7 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GioTech Ingenieria - Paginas Web Profesionales</title>
+  <title>GioTech Ingenieria - Desarrollo Web, Camaras de Seguridad y Soporte Tecnico</title>
+  <meta name="description" content="Desarrollo de paginas web profesionales, instalacion de camaras de seguridad y soporte tecnico para tu negocio. Tiendas online, landing pages, sistemas web y videovigilancia. Cotiza sin compromiso.">
+  <meta name="author" content="GioTech Ingenieria - George Moreno">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://giotechingenieria.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GioTech Ingenieria - Paginas Web Profesionales">
+  <meta property="og:description" content="Desarrollo web profesional, camaras de seguridad y soporte tecnico para tu negocio. Cotiza sin compromiso.">
+  <meta property="og:image" content="image/logo_1.png">
+  <meta property="og:url" content="https://giotechingenieria.com/">
+  <meta property="og:locale" content="es_CO">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GioTech Ingenieria - Paginas Web Profesionales">
+  <meta name="twitter:description" content="Desarrollo web profesional, camaras de seguridad y soporte tecnico para tu negocio. Cotiza sin compromiso.">
+  <meta name="twitter:image" content="image/logo_1.png">
+
+  <!-- Preconnect CDNs -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Google Fonts -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap">
+
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
   <link rel="stylesheet" href="css/styles.css">
@@ -14,18 +41,18 @@
   <div class="container">
     <div class="d-flex align-items-center justify-content-between">
       <a href="index.html" class="d-flex align-items-center gap-2 text-decoration-none flex-shrink-0">
-        <img src="image/logo_2.png" alt="GioTech Ingenieria" id="navLogo" data-bs-toggle="modal" data-bs-target="#logoModal" style="height:52px;width:auto;border-radius:50%;filter:drop-shadow(0 0 8px rgba(0,212,255,0.35));transition:all 0.3s;cursor:pointer" onmouseover="this.style.filter='drop-shadow(0 0 16px rgba(0,212,255,0.7))';this.style.transform='scale(1.07)'" onmouseout="this.style.filter='drop-shadow(0 0 8px rgba(0,212,255,0.35))';this.style.transform='scale(1)'">
+        <img src="image/logo_2.png" alt="GioTech Ingenieria" id="navLogo" data-bs-toggle="modal" data-bs-target="#logoModal" class="navbar-logo-img">
         <span class="navbar-brand-text" style="white-space:nowrap">GioTech Ingenieria</span>
       </a>
       <!-- Links desktop -->
       <div class="d-none d-lg-flex gap-3 align-items-center" style="flex-shrink:0">
+        <a href="#servicios" class="nav-link-custom" style="white-space:nowrap">Servicios</a>
         <a href="#nosotros" class="nav-link-custom" style="white-space:nowrap">Nosotros</a>
-        <a href="#demos" class="nav-link-custom" style="white-space:nowrap">Demos</a>
-        <a href="#personalizado" class="nav-link-custom" style="white-space:nowrap">Personalizacion</a>
+        <a href="#demos" class="nav-link-custom" style="white-space:nowrap">Demos Web</a>
         <a href="#cotizador" class="nav-link-custom" style="white-space:nowrap">Cotizar</a>
         <a href="#pagos" class="nav-link-custom" style="white-space:nowrap">Pagos</a>
-        <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" class="nav-link-custom" style="white-space:nowrap"><i class="bi bi-briefcase-fill me-1"></i>Portafolio</a>
-        <a href="https://wa.me/573502837223?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20GioTech%20Ingenieria%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" class="btn-primary-giotech" style="padding:0.5rem 1.2rem;font-size:0.85rem;white-space:nowrap"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
+        <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" rel="noopener noreferrer" class="nav-link-custom" style="white-space:nowrap"><i class="bi bi-briefcase-fill me-1"></i>Portafolio</a>
+        <a href="https://wa.me/573502837223?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20GioTech%20Ingenieria%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="btn-primary-giotech" style="padding:0.5rem 1.2rem;font-size:0.85rem;white-space:nowrap"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
       </div>
       <!-- Hamburger mobile -->
       <button class="d-lg-none navbar-hamburger" type="button" data-bs-toggle="collapse" data-bs-target="#navMobile" aria-expanded="false">
@@ -35,14 +62,14 @@
     <!-- Menu mobile desplegable -->
     <div class="collapse" id="navMobile">
       <div class="navbar-mobile-menu">
+        <a href="#servicios" class="navbar-mobile-link" onclick="bootstrap.Collapse.getInstance(document.getElementById('navMobile')).hide()">
+          <i class="bi bi-grid-3x3-gap-fill me-2"></i>Servicios
+        </a>
         <a href="#nosotros" class="navbar-mobile-link" onclick="bootstrap.Collapse.getInstance(document.getElementById('navMobile')).hide()">
           <i class="bi bi-info-circle-fill me-2"></i>Nosotros
         </a>
         <a href="#demos" class="navbar-mobile-link" onclick="bootstrap.Collapse.getInstance(document.getElementById('navMobile')).hide()">
-          <i class="bi bi-grid-fill me-2"></i>Demos
-        </a>
-        <a href="#personalizado" class="navbar-mobile-link" onclick="bootstrap.Collapse.getInstance(document.getElementById('navMobile')).hide()">
-          <i class="bi bi-palette2 me-2"></i>Personalizacion
+          <i class="bi bi-grid-fill me-2"></i>Demos Web
         </a>
         <a href="#cotizador" class="navbar-mobile-link" onclick="bootstrap.Collapse.getInstance(document.getElementById('navMobile')).hide()">
           <i class="bi bi-chat-dots-fill me-2"></i>Cotizar
@@ -50,7 +77,7 @@
         <a href="#pagos" class="navbar-mobile-link" onclick="bootstrap.Collapse.getInstance(document.getElementById('navMobile')).hide()">
           <i class="bi bi-credit-card-fill me-2"></i>Pagos
         </a>
-        <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" class="navbar-mobile-link">
+        <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" rel="noopener noreferrer" class="navbar-mobile-link">
           <i class="bi bi-briefcase-fill me-2"></i>Portafolio
         </a>
         <div class="pt-2 pb-1">
@@ -69,13 +96,13 @@
   <div class="container position-relative">
     <div class="row align-items-center g-5">
       <div class="col-lg-6">
-        <div class="hero-badge"><i class="bi bi-lightning-charge-fill me-1"></i>Desarrollo Web Profesional</div>
-        <h1 class="hero-title">Lleva tu negocio al <span class="gradient-text">mundo digital</span></h1>
-        <p class="hero-subtitle">Explora demos reales de paginas web profesionales y descubre como podemos transformar tu negocio. Cada sitio es <strong style="color:var(--accent-blue)">100% personalizado</strong> para ti.</p>
-        <div class="hero-price"><i class="bi bi-palette-fill me-2"></i>Tu marca, tus colores, tu estilo</div>
-        <p class="hero-price-note">Cuentanos tu idea y te cotizamos sin compromiso</p>
+        <div class="hero-badge"><i class="bi bi-lightning-charge-fill me-1"></i>Soluciones Tecnologicas Integrales</div>
+        <h1 class="hero-title">Tecnologia que impulsa tu <span class="gradient-text">negocio</span></h1>
+        <p class="hero-subtitle">Desarrollo web profesional, instalacion de camaras de seguridad y soporte tecnico. Todo lo que tu negocio necesita para <strong style="color:var(--accent-blue)">crecer y protegerse</strong>.</p>
+        <div class="hero-price"><i class="bi bi-shield-check me-2"></i>Desarrollo · Seguridad · Soporte</div>
+        <p class="hero-price-note">Cuentanos que necesitas y te asesoramos sin compromiso</p>
         <div class="hero-buttons">
-          <a href="#demos" class="btn-primary-giotech"><i class="bi bi-grid-fill me-2"></i>Ver demos</a>
+          <a href="#servicios" class="btn-primary-giotech"><i class="bi bi-grid-fill me-2"></i>Ver servicios</a>
           <a href="#cotizador" class="btn-outline-giotech"><i class="bi bi-chat-dots me-2"></i>Solicitar cotizacion</a>
         </div>
       </div>
@@ -102,40 +129,95 @@
   </div>
 </section>
 
-<!-- MISION Y VISION -->
-<section id="nosotros" style="padding:5rem 0;background:var(--bg-secondary)">
+<!-- SERVICIOS -->
+<section id="servicios" style="padding:5rem 0;background:var(--bg-secondary)">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="hero-badge"><i class="bi bi-grid-3x3-gap-fill me-1"></i>Nuestros servicios</div>
+      <h2 class="section-title">Soluciones <span class="gradient-text">tecnologicas</span> para tu negocio</h2>
+      <p class="section-subtitle">Ofrecemos servicios integrales de tecnologia para que tu negocio crezca, se proteja y funcione sin problemas.</p>
+    </div>
+    <div class="row g-4">
+      <!-- Desarrollo Web -->
+      <div class="col-md-6 col-lg-4">
+        <div class="demo-card" style="cursor:default">
+          <div class="demo-icon" style="background:rgba(0,212,255,0.2);color:var(--accent-blue)"><i class="bi bi-code-slash"></i></div>
+          <div class="demo-card-title">Desarrollo Web</div>
+          <div class="demo-card-desc">Paginas web profesionales, tiendas online, landing pages y sistemas web. 100% personalizadas para tu marca.</div>
+          <div style="margin-top:1.2rem;display:flex;flex-direction:column;gap:0.5rem;position:relative;z-index:1">
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-blue);font-size:0.8rem"></i><span style="color:var(--text-secondary);font-size:0.82rem">Diseno responsive</span></div>
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-blue);font-size:0.8rem"></i><span style="color:var(--text-secondary);font-size:0.82rem">SEO optimizado</span></div>
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-blue);font-size:0.8rem"></i><span style="color:var(--text-secondary);font-size:0.82rem">Integracion WhatsApp</span></div>
+          </div>
+          <div style="margin-top:1.5rem;position:relative;z-index:1"><a href="#demos" class="btn-outline-giotech" style="font-size:0.82rem;padding:0.5rem 1.2rem"><i class="bi bi-eye-fill me-1"></i>Ver demos</a></div>
+        </div>
+      </div>
+      <!-- Camaras de Seguridad -->
+      <div class="col-md-6 col-lg-4">
+        <div class="demo-card" style="cursor:default">
+          <div class="demo-icon" style="background:rgba(0,255,149,0.2);color:var(--accent-green)"><i class="bi bi-camera-video-fill"></i></div>
+          <div class="demo-card-title">Camaras de Seguridad</div>
+          <div class="demo-card-desc">Instalacion profesional de sistemas de videovigilancia para negocios y hogares. Monitoreo remoto desde tu celular 24/7.</div>
+          <div style="margin-top:1.2rem;display:flex;flex-direction:column;gap:0.5rem;position:relative;z-index:1">
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green);font-size:0.8rem"></i><span style="color:var(--text-secondary);font-size:0.82rem">Camaras HD / 4K</span></div>
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green);font-size:0.8rem"></i><span style="color:var(--text-secondary);font-size:0.82rem">Vision nocturna</span></div>
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green);font-size:0.8rem"></i><span style="color:var(--text-secondary);font-size:0.82rem">Grabacion y alertas</span></div>
+          </div>
+          <div style="margin-top:1.5rem;position:relative;z-index:1"><a href="#camaras" class="btn-outline-giotech" style="font-size:0.82rem;padding:0.5rem 1.2rem"><i class="bi bi-shield-check me-1"></i>Mas info</a></div>
+        </div>
+      </div>
+      <!-- Soporte Tecnico -->
+      <div class="col-md-6 col-lg-4">
+        <div class="demo-card" style="cursor:default">
+          <div class="demo-icon" style="background:rgba(168,85,247,0.2);color:#a855f7"><i class="bi bi-headset"></i></div>
+          <div class="demo-card-title">Soporte Tecnico</div>
+          <div class="demo-card-desc">Mantenimiento de equipos, configuracion de redes, instalacion de software y solucion de problemas tecnicos.</div>
+          <div style="margin-top:1.2rem;display:flex;flex-direction:column;gap:0.5rem;position:relative;z-index:1">
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:#a855f7;font-size:0.8rem"></i><span style="color:var(--text-secondary);font-size:0.82rem">Mantenimiento preventivo</span></div>
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:#a855f7;font-size:0.8rem"></i><span style="color:var(--text-secondary);font-size:0.82rem">Redes y conectividad</span></div>
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:#a855f7;font-size:0.8rem"></i><span style="color:var(--text-secondary);font-size:0.82rem">Atencion rapida</span></div>
+          </div>
+          <div style="margin-top:1.5rem;position:relative;z-index:1"><a href="#soporte" class="btn-outline-giotech" style="font-size:0.82rem;padding:0.5rem 1.2rem"><i class="bi bi-headset me-1"></i>Mas info</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NOSOTROS -->
+<section id="nosotros" style="padding:5rem 0;background:var(--bg-primary)">
   <div class="container">
     <div class="text-center mb-5">
       <div class="hero-badge"><i class="bi bi-compass-fill me-1"></i>Quienes somos</div>
       <h2 class="section-title">Nuestra <span class="gradient-text">identidad</span></h2>
-      <p class="section-subtitle">Los valores y propositos que guian cada proyecto que desarrollamos.</p>
+      <p class="section-subtitle">Los valores y propositos que guian cada servicio que ofrecemos.</p>
     </div>
     <div class="row g-4 align-items-stretch">
       <div class="col-md-6">
-        <div style="background:var(--bg-card);border:1px solid rgba(0,212,255,0.2);border-radius:20px;padding:2.5rem;height:100%;position:relative;overflow:hidden;transition:all 0.3s" onmouseover="this.style.borderColor='var(--accent-blue)';this.style.boxShadow='0 20px 50px rgba(0,212,255,0.12)'" onmouseout="this.style.borderColor='rgba(0,212,255,0.2)';this.style.boxShadow='none'">
+        <div style="background:var(--bg-card);border:1px solid rgba(0,212,255,0.2);border-radius:20px;padding:2.5rem;height:100%;position:relative;overflow:hidden">
           <div style="position:absolute;top:-20px;right:-20px;width:120px;height:120px;background:radial-gradient(circle,rgba(0,212,255,0.08),transparent);border-radius:50%"></div>
           <div style="width:64px;height:64px;background:linear-gradient(135deg,rgba(0,212,255,0.2),rgba(0,212,255,0.05));border:1px solid rgba(0,212,255,0.3);border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:1.8rem;color:var(--accent-blue);margin-bottom:1.5rem"><i class="bi bi-rocket-takeoff-fill"></i></div>
           <div style="display:inline-block;background:rgba(0,212,255,0.1);border:1px solid rgba(0,212,255,0.25);color:var(--accent-blue);padding:0.25rem 0.9rem;border-radius:20px;font-size:0.78rem;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;margin-bottom:1rem">Mision</div>
           <h3 style="font-size:1.4rem;font-weight:800;margin-bottom:1rem;line-height:1.3">Impulsar tu negocio con <span style="color:var(--accent-blue)">tecnologia real</span></h3>
-          <p style="color:var(--text-secondary);line-height:1.85;font-size:0.95rem">Brindar soluciones tecnologicas integrales mediante el desarrollo de paginas web profesionales y servicios de soporte tecnico, ayudando a empresas y emprendedores a optimizar sus procesos, fortalecer su presencia digital y aprovechar al maximo las herramientas tecnologicas para su crecimiento.</p>
+          <p style="color:var(--text-secondary);line-height:1.85;font-size:0.95rem">Brindar soluciones tecnologicas integrales mediante desarrollo web, instalacion de camaras de seguridad y soporte tecnico, ayudando a empresas y emprendedores a crecer, protegerse y aprovechar al maximo la tecnologia.</p>
           <div style="margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid rgba(0,212,255,0.12);display:flex;gap:1.5rem;flex-wrap:wrap">
-            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-blue)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Desarrollo web profesional</span></div>
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-blue)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Desarrollo web</span></div>
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-blue)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Videovigilancia</span></div>
             <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-blue)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Soporte tecnico</span></div>
-            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-blue)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Crecimiento digital</span></div>
           </div>
         </div>
       </div>
       <div class="col-md-6">
-        <div style="background:var(--bg-card);border:1px solid rgba(0,255,149,0.2);border-radius:20px;padding:2.5rem;height:100%;position:relative;overflow:hidden;transition:all 0.3s" onmouseover="this.style.borderColor='var(--accent-green)';this.style.boxShadow='0 20px 50px rgba(0,255,149,0.1)'" onmouseout="this.style.borderColor='rgba(0,255,149,0.2)';this.style.boxShadow='none'">
+        <div style="background:var(--bg-card);border:1px solid rgba(0,255,149,0.2);border-radius:20px;padding:2.5rem;height:100%;position:relative;overflow:hidden">
           <div style="position:absolute;top:-20px;right:-20px;width:120px;height:120px;background:radial-gradient(circle,rgba(0,255,149,0.07),transparent);border-radius:50%"></div>
           <div style="width:64px;height:64px;background:linear-gradient(135deg,rgba(0,255,149,0.2),rgba(0,255,149,0.05));border:1px solid rgba(0,255,149,0.3);border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:1.8rem;color:var(--accent-green);margin-bottom:1.5rem"><i class="bi bi-eye-fill"></i></div>
           <div style="display:inline-block;background:rgba(0,255,149,0.1);border:1px solid rgba(0,255,149,0.25);color:var(--accent-green);padding:0.25rem 0.9rem;border-radius:20px;font-size:0.78rem;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;margin-bottom:1rem">Vision</div>
-          <h3 style="font-size:1.4rem;font-weight:800;margin-bottom:1rem;line-height:1.3">Ser el aliado estrategico en tu <span style="color:var(--accent-green)">transformacion digital</span></h3>
-          <p style="color:var(--text-secondary);line-height:1.85;font-size:0.95rem">Ser una empresa reconocida por ofrecer soluciones tecnologicas confiables, eficientes e innovadoras, destacandose tanto en el desarrollo web como en el soporte tecnico, posicionando a GioTech Ingenieria como un aliado estrategico en la transformacion digital de negocios.</p>
+          <h3 style="font-size:1.4rem;font-weight:800;margin-bottom:1rem;line-height:1.3">Ser tu aliado en <span style="color:var(--accent-green)">tecnologia y seguridad</span></h3>
+          <p style="color:var(--text-secondary);line-height:1.85;font-size:0.95rem">Ser reconocidos por ofrecer soluciones tecnologicas confiables e innovadoras en desarrollo web, seguridad electronica y soporte tecnico, posicionando a GioTech Ingenieria como el aliado estrategico en el crecimiento tecnologico de negocios.</p>
           <div style="margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid rgba(0,255,149,0.12);display:flex;gap:1.5rem;flex-wrap:wrap">
             <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Confiables e innovadores</span></div>
             <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Aliado estrategico</span></div>
-            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Transformacion digital</span></div>
+            <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green)"></i><span style="color:var(--text-secondary);font-size:0.85rem">Crecimiento tecnologico</span></div>
           </div>
         </div>
       </div>
@@ -143,10 +225,88 @@
   </div>
 </section>
 
-<section class="demos-section" id="demos">
+<!-- CAMARAS DE SEGURIDAD (detalle) -->
+<section id="camaras" style="padding:5rem 0;background:var(--bg-secondary);border-top:4px solid #00ff95">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div style="width:80px;height:80px;background:linear-gradient(135deg,rgba(0,255,149,0.2),rgba(0,255,149,0.05));border:2px solid rgba(0,255,149,0.4);border-radius:24px;display:flex;align-items:center;justify-content:center;margin:0 auto 1.5rem;font-size:2.2rem;color:var(--accent-green)"><i class="bi bi-camera-video-fill"></i></div>
+      <div class="hero-badge" style="background:rgba(0,255,149,0.1);border-color:rgba(0,255,149,0.4);color:var(--accent-green)"><i class="bi bi-shield-lock-fill me-1"></i>Seguridad electronica</div>
+      <h2 class="section-title">Instalacion de <span style="color:var(--accent-green)">camaras de seguridad</span></h2>
+      <p class="section-subtitle">Protege tu negocio o hogar con sistemas de videovigilancia profesional. Instalacion, configuracion y monitoreo remoto.</p>
+    </div>
+    <div class="row g-4 mb-4">
+      <div class="col-md-6">
+        <div style="background:var(--bg-card);border:1px solid rgba(0,255,149,0.2);border-radius:20px;padding:2rem;height:100%">
+          <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:0.75rem"><i class="bi bi-building-fill me-2" style="color:var(--accent-green)"></i>Para negocios</h3>
+          <p style="color:var(--text-secondary);font-size:0.9rem;line-height:1.7;margin-bottom:1rem">Locales, oficinas, bodegas. Multiples camaras, cobertura completa y acceso remoto.</p>
+          <div class="d-flex align-items-center gap-2 mb-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green);font-size:0.8rem"></i><span style="color:var(--text-secondary);font-size:0.82rem">Deteccion de movimiento</span></div>
+          <div class="d-flex align-items-center gap-2 mb-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green);font-size:0.8rem"></i><span style="color:var(--text-secondary);font-size:0.82rem">DVR/NVR con grabacion</span></div>
+          <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green);font-size:0.8rem"></i><span style="color:var(--text-secondary);font-size:0.82rem">Acceso multi-usuario</span></div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div style="background:var(--bg-card);border:1px solid rgba(0,255,149,0.2);border-radius:20px;padding:2rem;height:100%">
+          <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:0.75rem"><i class="bi bi-house-door-fill me-2" style="color:var(--accent-green)"></i>Para hogares</h3>
+          <p style="color:var(--text-secondary);font-size:0.9rem;line-height:1.7;margin-bottom:1rem">Protege a tu familia. Monitorea desde el celular y recibe alertas en tiempo real.</p>
+          <div class="d-flex align-items-center gap-2 mb-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green);font-size:0.8rem"></i><span style="color:var(--text-secondary);font-size:0.82rem">Vision nocturna HD</span></div>
+          <div class="d-flex align-items-center gap-2 mb-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green);font-size:0.8rem"></i><span style="color:var(--text-secondary);font-size:0.82rem">Alertas al celular</span></div>
+          <div class="d-flex align-items-center gap-2"><i class="bi bi-check-circle-fill" style="color:var(--accent-green);font-size:0.8rem"></i><span style="color:var(--text-secondary);font-size:0.82rem">Audio bidireccional</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center"><a href="https://wa.me/573502837223?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20instalacion%20de%20camaras%20de%20seguridad.%20Podrian%20darme%20mas%20informacion%3F" target="_blank" rel="noopener noreferrer" class="btn-whatsapp" style="background:#00ff95;color:#0a0f1c"><i class="bi bi-whatsapp me-2"></i>Cotizar camaras de seguridad</a></div>
+  </div>
+</section>
+
+<!-- SOPORTE TECNICO (detalle) -->
+<section id="soporte" style="padding:5rem 0;background:var(--bg-primary);border-top:4px solid #a855f7">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div style="width:80px;height:80px;background:linear-gradient(135deg,rgba(168,85,247,0.2),rgba(168,85,247,0.05));border:2px solid rgba(168,85,247,0.4);border-radius:24px;display:flex;align-items:center;justify-content:center;margin:0 auto 1.5rem;font-size:2.2rem;color:#a855f7"><i class="bi bi-headset"></i></div>
+      <div class="hero-badge" style="background:rgba(168,85,247,0.1);border-color:rgba(168,85,247,0.4);color:#a855f7"><i class="bi bi-wrench-adjustable me-1"></i>Soporte profesional</div>
+      <h2 class="section-title">Soporte <span style="color:#a855f7">tecnico</span> para tu negocio</h2>
+      <p class="section-subtitle">Mantenimiento, reparacion y configuracion de equipos y redes. Tu negocio siempre funcionando.</p>
+    </div>
+    <div class="row g-4 mb-4">
+      <div class="col-6 col-lg-3">
+        <div class="stat-card text-center" style="border-color:rgba(168,85,247,0.2)">
+          <div style="width:50px;height:50px;background:linear-gradient(135deg,rgba(168,85,247,0.2),rgba(168,85,247,0.05));border-radius:14px;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-size:1.4rem;color:#a855f7"><i class="bi bi-pc-display"></i></div>
+          <div style="font-weight:700;font-size:0.9rem;margin-bottom:0.4rem">Mantenimiento</div>
+          <div style="color:var(--text-secondary);font-size:0.8rem">PCs y portatiles</div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="stat-card text-center" style="border-color:rgba(168,85,247,0.2)">
+          <div style="width:50px;height:50px;background:linear-gradient(135deg,rgba(168,85,247,0.2),rgba(168,85,247,0.05));border-radius:14px;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-size:1.4rem;color:#a855f7"><i class="bi bi-router-fill"></i></div>
+          <div style="font-weight:700;font-size:0.9rem;margin-bottom:0.4rem">Redes</div>
+          <div style="color:var(--text-secondary);font-size:0.8rem">WiFi y cableado</div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="stat-card text-center" style="border-color:rgba(168,85,247,0.2)">
+          <div style="width:50px;height:50px;background:linear-gradient(135deg,rgba(168,85,247,0.2),rgba(168,85,247,0.05));border-radius:14px;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-size:1.4rem;color:#a855f7"><i class="bi bi-download"></i></div>
+          <div style="font-weight:700;font-size:0.9rem;margin-bottom:0.4rem">Software</div>
+          <div style="color:var(--text-secondary);font-size:0.8rem">Instalacion y config</div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="stat-card text-center" style="border-color:rgba(168,85,247,0.2)">
+          <div style="width:50px;height:50px;background:linear-gradient(135deg,rgba(168,85,247,0.2),rgba(168,85,247,0.05));border-radius:14px;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-size:1.4rem;color:#a855f7"><i class="bi bi-lightning-charge-fill"></i></div>
+          <div style="font-weight:700;font-size:0.9rem;margin-bottom:0.4rem">Rapido</div>
+          <div style="color:var(--text-secondary);font-size:0.8rem">Presencial o remoto</div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center"><a href="https://wa.me/573502837223?text=Hola%2C%20necesito%20soporte%20tecnico.%20Podrian%20ayudarme%3F" target="_blank" rel="noopener noreferrer" style="background:#a855f7;border:none;color:#fff;font-weight:700;padding:0.75rem 2rem;border-radius:50px;transition:all 0.3s;text-decoration:none;display:inline-flex;align-items:center;gap:0.5rem;cursor:pointer"><i class="bi bi-whatsapp me-2"></i>Solicitar soporte tecnico</a></div>
+  </div>
+</section>
+
+<section class="demos-section" id="demos" style="border-top:4px solid #00d4ff">
   <div class="container">
 
     <div class="text-center mb-5">
+      <div style="width:80px;height:80px;background:linear-gradient(135deg,rgba(0,212,255,0.2),rgba(0,212,255,0.05));border:2px solid rgba(0,212,255,0.4);border-radius:24px;display:flex;align-items:center;justify-content:center;margin:0 auto 1.5rem;font-size:2.2rem;color:var(--accent-blue)"><i class="bi bi-code-slash"></i></div>
+      <div class="hero-badge"><i class="bi bi-palette-fill me-1"></i>Desarrollo web</div>
       <h2 class="section-title">Explora nuestros <span class="gradient-text">demos</span></h2>
       <p class="section-subtitle">Haz clic en cualquier demo para verlo en accion. Cada uno muestra como se veria tu negocio online.</p>
     </div>
@@ -252,7 +412,7 @@
         <button class="btn-primary-giotech" onclick="openWhatsApp('Hola, me interesa una pagina de prueba para ver como quedaria mi sitio web. Podrian hacerme una?')">
           <i class="bi bi-whatsapp me-2"></i>Solicitar pagina de prueba
         </button>
-        <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" class="btn-outline-giotech">
+        <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" rel="noopener noreferrer" class="btn-outline-giotech">
           <i class="bi bi-briefcase-fill me-2"></i>Ver portafolio
         </a>
       </div>
@@ -272,13 +432,15 @@
           <div class="mb-4">
             <p class="form-label-custom">Tipo de pagina que necesitas</p>
             <select class="form-select-custom" id="tipoPagina" onchange="actualizarResumen()">
-              <option value="">-- Selecciona un tipo --</option>
+              <option value="">-- Selecciona un servicio --</option>
               <option value="informativa">Pagina Informativa</option>
               <option value="landing">Landing Page</option>
               <option value="tienda">Tienda Online</option>
               <option value="sistema">Sistema Web Personalizado</option>
               <option value="restaurante">Pagina para Restaurante</option>
               <option value="negocio">Negocio Local</option>
+              <option value="camaras">Camaras de Seguridad</option>
+              <option value="soporte">Soporte Tecnico</option>
               <option value="otro">Otro (lo describo abajo)</option>
             </select>
           </div>
@@ -324,12 +486,12 @@
 <section class="custom-project-section">
   <div class="container">
     <div class="custom-project-card">
-      <h2 class="section-title mb-3">No encuentras lo que buscas?</h2>
+      <h2 class="section-title mb-3">Necesitas algo diferente?</h2>
       <p style="color:var(--text-secondary);font-size:1.05rem;max-width:600px;margin:0 auto 2rem">
-        Estos son solo algunos ejemplos. Podemos desarrollar <strong style="color:var(--accent-blue)">cualquier tipo de pagina web</strong> segun las necesidades de tu negocio.
+        Ademas de paginas web, instalamos camaras de seguridad y ofrecemos soporte tecnico. <strong style="color:var(--accent-blue)">Cuentanos que necesitas</strong> y te asesoramos sin compromiso.
       </p>
-      <a href="https://wa.me/573502837223?text=Hola%2C%20quiero%20desarrollar%20un%20proyecto%20web%20personalizado%20con%20GioTech%20Ingenieria." target="_blank" class="btn-whatsapp" style="position:relative;z-index:1">
-        <i class="bi bi-whatsapp me-2"></i>Solicitar proyecto personalizado
+      <a href="https://wa.me/573502837223?text=Hola%2C%20quiero%20informacion%20sobre%20los%20servicios%20de%20GioTech%20Ingenieria." target="_blank" rel="noopener noreferrer" class="btn-whatsapp" style="position:relative;z-index:1">
+        <i class="bi bi-whatsapp me-2"></i>Contactar a GioTech
       </a>
     </div>
   </div>
@@ -403,7 +565,7 @@
 
     <div style="text-align:center">
       <p style="color:var(--text-secondary);font-size:0.95rem;margin-bottom:1.5rem">Tienes dudas sobre los pagos? Contactanos y te explicamos todo.</p>
-      <a href="https://wa.me/573502837223?text=Hola%2C%20tengo%20dudas%20sobre%20los%20metodos%20de%20pago.%20Podrian%20ayudarme%3F" target="_blank" class="btn-primary-giotech">
+      <a href="https://wa.me/573502837223?text=Hola%2C%20tengo%20dudas%20sobre%20los%20metodos%20de%20pago.%20Podrian%20ayudarme%3F" target="_blank" rel="noopener noreferrer" class="btn-primary-giotech">
         <i class="bi bi-whatsapp me-2"></i>Consultar sobre pagos
       </a>
     </div>
@@ -496,7 +658,7 @@
 
         <div class="text-center mt-4">
           <p style="color:var(--text-secondary);font-size:0.9rem;margin-bottom:1rem">Tienes otra pregunta?</p>
-          <a href="https://wa.me/573502837223?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20sus%20servicios." target="_blank" class="btn-outline-giotech" style="font-size:0.9rem;padding:0.6rem 1.5rem">
+          <a href="https://wa.me/573502837223?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20sus%20servicios." target="_blank" rel="noopener noreferrer" class="btn-outline-giotech" style="font-size:0.9rem;padding:0.6rem 1.5rem">
             <i class="bi bi-whatsapp me-2"></i>Preguntanos por WhatsApp
           </a>
         </div>
@@ -508,24 +670,24 @@
 <footer class="footer-giotech">
   <div class="container">
     <div class="mb-3">
-      <img src="image/logo_1.png" alt="GioTech Ingenieria" style="height:68px;width:auto;border-radius:50%;filter:drop-shadow(0 0 12px rgba(0,212,255,0.35));cursor:pointer;transition:all 0.3s" data-bs-toggle="modal" data-bs-target="#logoModal" onmouseover="this.style.filter='drop-shadow(0 0 20px rgba(0,212,255,0.7))'" onmouseout="this.style.filter='drop-shadow(0 0 12px rgba(0,212,255,0.35))'">
+      <img src="image/logo_1.png" alt="GioTech Ingenieria" class="footer-logo-img" data-bs-toggle="modal" data-bs-target="#logoModal">
     </div>
     <div class="footer-brand">GioTech Ingenieria</div>
     <p class="footer-text">Desarrollado por George Moreno | GioTech Ingenieria &copy; <span class="footer-year"></span></p>
-    <p class="footer-text mt-1">Desarrollo web profesional a tu medida</p>
+    <p class="footer-text mt-1">Desarrollo web · Camaras de seguridad · Soporte tecnico</p>
     <div class="mt-3 d-flex gap-3 justify-content-center flex-wrap">
-      <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" style="color:var(--accent-blue);text-decoration:none;font-size:0.9rem"><i class="bi bi-briefcase-fill me-1"></i>Ver Portafolio</a>
-      <a href="https://github.com/YorchMorenola" target="_blank" style="color:#6e8efb;text-decoration:none;font-size:0.9rem"><i class="bi bi-github me-1"></i>GitHub</a>
-      <a href="https://wa.me/573502837223?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20GioTech%20Ingenieria%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" style="color:var(--accent-green);text-decoration:none;font-size:0.9rem"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
+      <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" rel="noopener noreferrer" style="color:var(--accent-blue);text-decoration:none;font-size:0.9rem"><i class="bi bi-briefcase-fill me-1"></i>Ver Portafolio</a>
+      <a href="https://github.com/YorchMorenola" target="_blank" rel="noopener noreferrer" style="color:#6e8efb;text-decoration:none;font-size:0.9rem"><i class="bi bi-github me-1"></i>GitHub</a>
+      <a href="https://wa.me/573502837223?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20GioTech%20Ingenieria%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" style="color:var(--accent-green);text-decoration:none;font-size:0.9rem"><i class="bi bi-whatsapp me-1"></i>WhatsApp</a>
     </div>
   </div>
 </footer>
 
-<a href="#" class="whatsapp-float" onclick="openWhatsApp(WA_MESSAGES.general);return false;" title="Contactar por WhatsApp">
+<a href="#" class="whatsapp-float" onclick="openWhatsApp(WA_MESSAGES.general);return false;" title="Contactar por WhatsApp" aria-label="Contactar por WhatsApp">
   <i class="bi bi-whatsapp"></i>
 </a>
 
-<button class="chatbot-toggle" id="chatbotToggle"><i class="bi bi-chat-heart-fill"></i></button>
+<button class="chatbot-toggle" id="chatbotToggle" aria-label="Abrir chat con asesora virtual"><i class="bi bi-chat-heart-fill"></i></button>
 <div class="chatbot-window" id="chatbotWindow">
   <div class="chatbot-header">
     <div class="chatbot-header-info">
@@ -543,6 +705,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 <script src="js/whatsapp.js"></script>
 <script src="js/app.js"></script>
+<script src="js/cotizador.js"></script>
 <script src="js/chatbot.js"></script>
 
 <!-- MODAL LOGO -->
@@ -560,51 +723,12 @@
         <img src="image/logo_1.png" alt="GioTech Ingenieria" style="max-width:100%;max-height:320px;width:auto;filter:drop-shadow(0 0 24px rgba(0,212,255,0.4))">
       </div>
       <div class="modal-footer" style="border-top:1px solid rgba(0,212,255,0.15);padding:1.25rem 1.75rem;justify-content:center;gap:0.75rem">
-        <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" class="btn-outline-giotech" style="font-size:0.85rem;padding:0.5rem 1.2rem"><i class="bi bi-briefcase-fill me-1"></i>Ver portafolio</a>
+        <a href="https://yorchmoreno.github.io/PORTAFOLIO/" target="_blank" rel="noopener noreferrer" class="btn-outline-giotech" style="font-size:0.85rem;padding:0.5rem 1.2rem"><i class="bi bi-briefcase-fill me-1"></i>Ver portafolio</a>
         <button class="btn-primary-giotech" style="font-size:0.85rem;padding:0.5rem 1.2rem" onclick="openWhatsApp(WA_MESSAGES.general)" data-bs-dismiss="modal"><i class="bi bi-whatsapp me-1"></i>Contactar</button>
       </div>
     </div>
   </div>
 </div>
-<script>
-function actualizarResumen() {
-  var tipo = document.getElementById("tipoPagina");
-  var tipoVal = tipo.value;
-  var tipoText = tipoVal ? tipo.options[tipo.selectedIndex].text : "";
-  var extras = [];
-  document.querySelectorAll(".extra-check:checked").forEach(function(cb){ extras.push(cb.value); });
-  var desc = document.getElementById("descripcion").value.trim();
-  var rs = document.getElementById("resumenSection");
-  var rp = document.getElementById("resumenPlaceholder");
-  if (tipoVal || extras.length > 0 || desc) {
-    rs.style.display = "block"; 
-    rp.style.display = "none";
-    document.getElementById("tipoResult").textContent = tipoText || "Tipo no seleccionado";
-    var extrasEl = document.getElementById("extrasResult");
-    if (extras.length > 0) {
-      extrasEl.innerHTML = "<strong>Funcionalidades:</strong><br>" + extras.join(", ");
-    } else { 
-      extrasEl.innerHTML = ""; 
-    }
-  } else { 
-    rs.style.display = "none"; 
-    rp.style.display = "block"; 
-  }
-}
 
-function enviarSolicitud() {
-  var tipo = document.getElementById("tipoPagina");
-  var tipoText = tipo.value ? tipo.options[tipo.selectedIndex].text : "No especificado";
-  var extras = [];
-  document.querySelectorAll(".extra-check:checked").forEach(function(cb){ extras.push(cb.value); });
-  var desc = document.getElementById("descripcion").value.trim();
-  var msg = "Hola, me interesa una pagina web con GioTech Ingenieria.\n\nTipo: " + tipoText;
-  if (extras.length > 0) msg += "\nFuncionalidades: " + extras.join(", ");
-  if (desc) msg += "\n\nDescripcion: " + desc;
-  msg += "\n\nQuedo atento a su cotizacion.";
-  openWhatsApp(msg);
-  if (typeof mostrarToast === 'function') mostrarToast('Solicitud enviada por WhatsApp!', 'success');
-}
-</script>
 </body>
 </html>

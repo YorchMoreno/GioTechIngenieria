@@ -2,8 +2,6 @@
    GioTech Ingenieria - Global Styles
    ============================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
-
 :root {
   --bg-primary: #0a0f1c;
   --bg-secondary: #0d1526;
@@ -46,6 +44,20 @@ body {
   position: sticky;
   top: 0;
   z-index: 1000;
+}
+
+.navbar-logo-img {
+  height: 52px;
+  width: auto;
+  border-radius: 50%;
+  filter: drop-shadow(0 0 8px rgba(0, 212, 255, 0.35));
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.navbar-logo-img:hover {
+  filter: drop-shadow(0 0 16px rgba(0, 212, 255, 0.7));
+  transform: scale(1.07);
 }
 
 .navbar-giotech .container > div {
@@ -379,8 +391,7 @@ body {
   margin-bottom: 0.5rem;
 }
 
-.form-select-custom,
-.form-check-custom {
+.form-select-custom {
   background: rgba(255,255,255,0.05);
   border: 1px solid var(--border-color);
   color: var(--text-primary);
@@ -433,8 +444,6 @@ body {
 }
 
 .price-label { color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 0.5rem; }
-.price-amount { font-size: 2.5rem; font-weight: 800; color: var(--accent-green); }
-.price-currency { font-size: 1rem; color: var(--text-secondary); }
 
 /* ---- PROYECTO PERSONALIZADO ---- */
 .custom-project-section { padding: 5rem 0; }
@@ -467,6 +476,19 @@ body {
   border-top: 1px solid var(--border-color);
   padding: 2.5rem 0;
   text-align: center;
+}
+
+.footer-logo-img {
+  height: 68px;
+  width: auto;
+  border-radius: 50%;
+  filter: drop-shadow(0 0 12px rgba(0, 212, 255, 0.35));
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.footer-logo-img:hover {
+  filter: drop-shadow(0 0 20px rgba(0, 212, 255, 0.7));
 }
 
 .footer-brand {
@@ -509,7 +531,6 @@ body {
 }
 
 /* ---- CHATBOT ---- */
-/* chatbot-toggle redefinido en sección RESPONSIVE arriba */
 
 .chatbot-window {
   position: fixed;
@@ -701,8 +722,6 @@ body {
 }
 
 .stat-card:hover { border-color: var(--accent-blue); transform: translateY(-4px); }
-.stat-number { font-size: 2.5rem; font-weight: 800; background: var(--gradient-main); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-.stat-label { color: var(--text-secondary); font-size: 0.9rem; }
 
 /* ---- ANIMATIONS ---- */
 @keyframes fadeInUp {
@@ -834,10 +853,6 @@ body {
 }
 
 /* ---- UTILITY ---- */
-.text-accent-blue { color: var(--accent-blue); }
-.text-accent-green { color: var(--accent-green); }
-.bg-card { background: var(--bg-card); }
-.border-accent { border-color: var(--border-color) !important; }
 .section-pad { padding: 5rem 0; }
 
 /* ---- ACCORDION FAQ ---- */
